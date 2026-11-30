@@ -1,7 +1,6 @@
 universe: 3693
 downloaded 1/1
-latest session rebuilt from 60m bars: 1, official close applied: 1
-benchmark last bars: ['2026-11-25', '2026-11-26', '2026-11-27']
+benchmark last bars: ['2026-11-26', '2026-11-27', '2026-11-30']
 downloaded 150/3728
 downloaded 300/3728
 downloaded 450/3728
@@ -18,13 +17,16 @@ downloaded 1950/3728
 downloaded 2100/3728
 downloaded 2250/3728
 downloaded 2400/3728
+Failed to get ticker '7074.T' reason: Failed to perform, curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
 downloaded 2550/3728
 downloaded 2700/3728
 $7523.T: possibly delisted; no price data found  (period=5d)
+$7677.T: possibly delisted; no price data found  (period=5d)
 
-1 Failed download:
-['7523.T']: possibly delisted; no price data found  (period=5d)
+2 Failed downloads:
+['7523.T', '7677.T']: possibly delisted; no price data found  (period=5d)
 patch failed 7523.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
+patch failed 7677.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 downloaded 2850/3728
 downloaded 3000/3728
 downloaded 3150/3728
@@ -32,12 +34,12 @@ downloaded 3300/3728
 downloaded 3450/3728
 downloaded 3600/3728
 downloaded 3728/3728
-latest session rebuilt from 60m bars: 3672, official close applied: 3671
+latest session rebuilt from 60m bars: 20, official close applied: 20
 downloaded 1/1
-last bar dates: {'2026-11-27': 3645, '2026-11-26': 45, '2026-11-24': 1}
-liquid & enough history: 1159
-regime: {'benchmark_close': 401.4, 'benchmark_sma50': 418.46999829101566, 'benchmark_sma200': 407.9083995361328, 'benchmark_state': 'mixed', 'pct_above_sma50': 34.8, 'pct_above_sma200': 43.4, 'pct_trend_template': 20.4, 'benchmark_distribution_days_25': 6, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
-trend + RS pass: 237
+last bar dates: {'2026-11-30': 3670, '2026-11-27': 19, '2026-11-24': 1}
+liquid & enough history: 1126
+regime: {'benchmark_close': 408.20001220703125, 'benchmark_sma50': 418.2399981689453, 'benchmark_sma200': 408.09289962768554, 'benchmark_state': 'mixed', 'pct_above_sma50': 34.5, 'pct_above_sma200': 44.1, 'pct_trend_template': 20.2, 'benchmark_distribution_days_25': 5, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+trend + RS pass: 227
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
@@ -265,16 +267,6 @@ HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","descri
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-fundamentals known: 0/237
+fundamentals known: 0/227
 price table: 3729 tickers
-done: A=68 B=110 errors=0
+done: A=48 B=127 errors=0
