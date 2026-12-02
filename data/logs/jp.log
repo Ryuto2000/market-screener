@@ -1,7 +1,6 @@
 universe: 3693
 downloaded 1/1
-latest session rebuilt from 60m bars: 1, official close applied: 1
-benchmark last bars: ['2026-11-27', '2026-11-30', '2026-12-01']
+benchmark last bars: ['2026-11-30', '2026-12-01', '2026-12-02']
 downloaded 150/3728
 downloaded 300/3728
 downloaded 450/3728
@@ -14,6 +13,11 @@ $3544.T: possibly delisted; no price data found  (period=5d)
 patch failed 3544.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 downloaded 900/3728
 downloaded 1050/3728
+$4178.T: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['4178.T']: possibly delisted; no price data found  (period=5d)
+patch failed 4178.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 downloaded 1200/3728
 downloaded 1350/3728
 downloaded 1500/3728
@@ -34,15 +38,20 @@ downloaded 2850/3728
 downloaded 3000/3728
 downloaded 3150/3728
 downloaded 3300/3728
+$9087.T: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['9087.T']: possibly delisted; no price data found  (period=5d)
+patch failed 9087.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 downloaded 3450/3728
 downloaded 3600/3728
 downloaded 3728/3728
-latest session rebuilt from 60m bars: 3679, official close applied: 3678
+latest session rebuilt from 60m bars: 53, official close applied: 53
 downloaded 1/1
-last bar dates: {'2026-12-01': 3653, '2026-11-30': 36, '2026-11-24': 1}
-liquid & enough history: 1127
-regime: {'benchmark_close': 411.0, 'benchmark_sma50': 417.987998046875, 'benchmark_sma200': 408.23089950561524, 'benchmark_state': 'mixed', 'pct_above_sma50': 37.4, 'pct_above_sma200': 45.7, 'pct_trend_template': 22.0, 'benchmark_distribution_days_25': 5, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
-trend + RS pass: 248
+last bar dates: {'2026-12-02': 3622, '2026-12-01': 66, '2026-11-24': 1}
+liquid & enough history: 1109
+regime: {'benchmark_close': 414.3999938964844, 'benchmark_sma50': 417.8499981689453, 'benchmark_sma200': 408.3838995361328, 'benchmark_state': 'mixed', 'pct_above_sma50': 38.5, 'pct_above_sma200': 46.4, 'pct_trend_template': 22.2, 'benchmark_distribution_days_25': 5, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+trend + RS pass: 246
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
@@ -289,8 +298,6 @@ HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","descri
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-fundamentals known: 0/248
+fundamentals known: 0/246
 price table: 3729 tickers
-done: A=58 B=125 errors=0
+done: A=60 B=130 errors=0
