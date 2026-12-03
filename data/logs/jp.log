@@ -1,53 +1,37 @@
-universe: 3693
+universe: 3696
 downloaded 1/1
-latest session rebuilt from 60m bars: 1, official close applied: 1
-benchmark last bars: ['2026-11-30', '2026-12-01', '2026-12-02']
-downloaded 150/3728
-downloaded 300/3728
-downloaded 450/3728
-downloaded 600/3728
-downloaded 750/3728
-$3544.T: possibly delisted; no price data found  (period=5d)
-
-1 Failed download:
-['3544.T']: possibly delisted; no price data found  (period=5d)
-patch failed 3544.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
-downloaded 900/3728
-downloaded 1050/3728
-$4178.T: possibly delisted; no price data found  (period=5d)
-
-1 Failed download:
-['4178.T']: possibly delisted; no price data found  (period=5d)
-patch failed 4178.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
-downloaded 1200/3728
-downloaded 1350/3728
-downloaded 1500/3728
-downloaded 1650/3728
-downloaded 1800/3728
-downloaded 1950/3728
-downloaded 2100/3728
-downloaded 2250/3728
-downloaded 2400/3728
-downloaded 2550/3728
-downloaded 2700/3728
-$7523.T: possibly delisted; no price data found  (period=5d)
-
-1 Failed download:
-['7523.T']: possibly delisted; no price data found  (period=5d)
-patch failed 7523.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
-downloaded 2850/3728
-downloaded 3000/3728
-downloaded 3150/3728
-downloaded 3300/3728
-downloaded 3450/3728
-downloaded 3600/3728
-downloaded 3728/3728
-latest session rebuilt from 60m bars: 3681, official close applied: 3680
+benchmark last bars: ['2026-12-01', '2026-12-02', '2026-12-03']
+downloaded 150/3731
+downloaded 300/3731
+downloaded 450/3731
+downloaded 600/3731
+downloaded 750/3731
+downloaded 900/3731
+downloaded 1050/3731
+downloaded 1200/3731
+downloaded 1350/3731
+downloaded 1500/3731
+downloaded 1650/3731
+downloaded 1800/3731
+downloaded 1950/3731
+downloaded 2100/3731
+downloaded 2250/3731
+downloaded 2400/3731
+downloaded 2550/3731
+downloaded 2700/3731
+downloaded 2850/3731
+downloaded 3000/3731
+downloaded 3150/3731
+downloaded 3300/3731
+downloaded 3450/3731
+downloaded 3600/3731
+downloaded 3731/3731
+latest session rebuilt from 60m bars: 8, official close applied: 8
 downloaded 1/1
-last bar dates: {'2026-12-02': 3652, '2026-12-01': 36, '2026-11-24': 1}
-liquid & enough history: 1122
-regime: {'benchmark_close': 411.9, 'benchmark_sma50': 417.79999829101564, 'benchmark_sma200': 408.3713995666504, 'benchmark_state': 'mixed', 'pct_above_sma50': 38.6, 'pct_above_sma200': 45.1, 'pct_trend_template': 22.5, 'benchmark_distribution_days_25': 5, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
-trend + RS pass: 252
+last bar dates: {'2026-12-03': 3668, '2026-12-02': 27, '2026-11-30': 1}
+liquid & enough history: 1110
+regime: {'benchmark_close': 418.79998779296875, 'benchmark_sma50': 417.697998046875, 'benchmark_sma200': 408.5473994445801, 'benchmark_state': 'uptrend', 'pct_above_sma50': 43.4, 'pct_above_sma200': 49.1, 'pct_trend_template': 23.3, 'benchmark_distribution_days_25': 5, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+trend + RS pass: 259
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
@@ -298,6 +282,6 @@ HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","descri
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-fundamentals known: 0/252
-price table: 3729 tickers
-done: A=83 B=97 errors=0
+fundamentals known: 0/259
+price table: 3732 tickers
+done: A=89 B=107 errors=0
