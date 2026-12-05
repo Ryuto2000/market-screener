@@ -1,3 +1,7 @@
-downloaded 150/288
-downloaded 288/288
-11:15:48 followed: 2226 of 2306
+
+1 Failed download:
+['2810.T']: OperationalError('database is locked')
+downloaded 150/303
+downloaded 300/303
+downloaded 303/303
+11:25:25 followed: 2612 of 2706
