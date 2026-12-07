@@ -1,6 +1,5 @@
 universe: 3696
 downloaded 1/1
-latest session rebuilt from 60m bars: 1, official close applied: 1
 benchmark last bars: ['2026-12-03', '2026-12-04', '2026-12-07']
 downloaded 150/3731
 downloaded 300/3731
@@ -34,11 +33,11 @@ $7878.T: possibly delisted; no price data found  (period=5d)
 patch failed 7878.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 patch failed 1679.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 downloaded 3731/3731
-latest session rebuilt from 60m bars: 3705, official close applied: 3704
+latest session rebuilt from 60m bars: 3668, official close applied: 3667
 downloaded 1/1
 last bar dates: {'2026-12-07': 3674, '2026-12-04': 21, '2026-11-30': 1}
 liquid & enough history: 1084
-regime: {'benchmark_close': 409.2, 'benchmark_sma50': 417.03199865722655, 'benchmark_sma200': 408.72039956665037, 'benchmark_state': 'mixed', 'pct_above_sma50': 39.2, 'pct_above_sma200': 45.3, 'pct_trend_template': 22.4, 'benchmark_distribution_days_25': 6, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+regime: {'benchmark_close': 409.20001220703125, 'benchmark_sma50': 417.03199890136716, 'benchmark_sma200': 408.72039962768554, 'benchmark_state': 'mixed', 'pct_above_sma50': 39.2, 'pct_above_sma200': 45.3, 'pct_trend_template': 22.4, 'benchmark_distribution_days_25': 6, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
 trend + RS pass: 243
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
