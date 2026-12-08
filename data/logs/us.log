@@ -1,24 +1,30 @@
 warning: no symbol table found at https://en.wikipedia.org/wiki/Nasdaq-100
 universe: 903
 downloaded 1/1
-benchmark last bars: ['2026-12-02', '2026-12-03', '2026-12-04']
+benchmark last bars: ['2026-12-03', '2026-12-04', '2026-12-07']
 downloaded 1/1
 downloaded 150/918
 downloaded 300/918
 downloaded 450/918
 downloaded 600/918
 downloaded 750/918
-$TCBI: possibly delisted; no price data found  (period=5d)
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TXCP[35]"}}}
+$TXCP[35]: No data found, symbol may be delisted
 
 1 Failed download:
-['TCBI']: possibly delisted; no price data found  (period=5d)
-patch failed TCBI: Invalid comparison between dtype=datetime64[us, America/New_York] and Timestamp
+['TXCP[35]']: No data found, symbol may be delisted
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TXCP[35]"}}}
+$TXCP[35]: No data found, symbol may be delisted
+
+1 Failed download:
+['TXCP[35]']: No data found, symbol may be delisted
+patch failed TXCP[35]: Invalid comparison between dtype=datetime64[us, America/New_York] and Timestamp
 downloaded 900/918
 downloaded 918/918
-last bar dates: {'2026-12-04': 901, '2026-12-01': 2}
-liquid & enough history: 895
-regime: {'benchmark_close': 728.0800170898438, 'benchmark_sma50': 753.8937951660156, 'benchmark_sma200': 734.6497494506835, 'benchmark_state': 'mixed', 'pct_above_sma50': 60.8, 'pct_above_sma200': 54.3, 'pct_trend_template': 30.2, 'benchmark_distribution_days_25': 9, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
-trend + RS pass: 270
-fundamentals known: 247/270
-price table: 919 tickers
+last bar dates: {'2026-12-07': 902}
+liquid & enough history: 898
+regime: {'benchmark_close': 721.1400146484375, 'benchmark_sma50': 752.8895959472657, 'benchmark_sma200': 734.8082995605469, 'benchmark_state': 'mixed', 'pct_above_sma50': 57.0, 'pct_above_sma200': 52.4, 'pct_trend_template': 29.5, 'benchmark_distribution_days_25': 8, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+trend + RS pass: 265
+fundamentals known: 0/265
+price table: 918 tickers
 done: A=0 B=0 errors=0
