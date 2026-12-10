@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:43:53+00:00",
+ "generated_at": "2026-12-10T23:24:48+00:00",
  "market": "jp",
  "data_date": "2026-12-10",
  "benchmark": {
@@ -8,8 +8,8 @@
   "ret_6m": -0.021
  },
  "counts": {
-  "A": 87,
-  "B": 123
+  "A": 85,
+  "B": 125
  },
  "A": [
   {
@@ -469,8 +469,7 @@
     "rs_beats_benchmark": true
    },
    "triggers": [
-    "b_near_high",
-    "c_pullback"
+    "b_near_high"
    ],
    "breakout_level": null,
    "breakout_date": null,
@@ -2011,10 +2010,10 @@
    "macd_hist_3d": -1.485,
    "bb_pctb": 0.7118,
    "pct_above_sma200": 0.2011,
-   "day_range_pos": 0.907,
-   "atr14": 54.6807,
-   "atr_pct": 0.0204,
-   "stop_atr_mult": 3.9151,
+   "day_range_pos": 0.8667,
+   "atr14": 54.8235,
+   "atr_pct": 0.0205,
+   "stop_atr_mult": 3.9049,
    "gap_date": null,
    "gap_pct": null,
    "gap_held": null,
@@ -2246,8 +2245,7 @@
     "rs_beats_benchmark": true
    },
    "triggers": [
-    "b_near_high",
-    "c_pullback"
+    "b_near_high"
    ],
    "breakout_level": null,
    "breakout_date": null,
@@ -3267,8 +3265,7 @@
     "rs_beats_benchmark": true
    },
    "triggers": [
-    "b_near_high",
-    "c_pullback"
+    "b_near_high"
    ],
    "breakout_level": null,
    "breakout_date": null,
@@ -3509,7 +3506,7 @@
    "ret_6m": 0.1979,
    "rs_raw": 0.1001,
    "vol_ratio": 0.9318,
-   "turnover_20d": 30934986272.9855,
+   "turnover_20d": 30934986217.0152,
    "trend_ok": true,
    "trend_detail": {
     "sma50_gt_sma200": true,
@@ -3549,7 +3546,7 @@
    "range10": 0.0471,
    "updown_vol_50": 1.1897,
    "plus": [],
-   "market_cap": 14094213783328.8,
+   "market_cap": 14094213291480.578,
    "liquidity_ok": true,
    "next_earnings": null,
    "bdays_to_earnings": null,
@@ -3671,7 +3668,7 @@
    "ret_6m": 0.1417,
    "rs_raw": 0.077,
    "vol_ratio": 0.767,
-   "turnover_20d": 18658833787.3221,
+   "turnover_20d": 18658833777.6916,
    "trend_ok": true,
    "trend_detail": {
     "sma50_gt_sma200": true,
@@ -3711,7 +3708,7 @@
    "range10": 0.0485,
    "updown_vol_50": 1.1566,
    "plus": [],
-   "market_cap": 11581784864554.799,
+   "market_cap": 11581784718320.615,
    "liquidity_ok": true,
    "next_earnings": null,
    "bdays_to_earnings": null,
@@ -3752,7 +3749,7 @@
    "ret_6m": 0.2508,
    "rs_raw": 0.0885,
    "vol_ratio": 0.4983,
-   "turnover_20d": 19120835003.7702,
+   "turnover_20d": 19120835013.0643,
    "trend_ok": true,
    "trend_detail": {
     "sma50_gt_sma200": true,
@@ -3792,7 +3789,7 @@
    "range10": 0.0268,
    "updown_vol_50": 1.0397,
    "plus": [],
-   "market_cap": 3575814982194.4004,
+   "market_cap": 3575815045991.66,
    "liquidity_ok": true,
    "next_earnings": null,
    "bdays_to_earnings": null,
@@ -5863,6 +5860,87 @@
    "rs_excess": 0.2841
   },
   {
+   "ticker": "9601.T",
+   "code": "9601",
+   "name": "松竹",
+   "market": "プライム",
+   "sector": "情報・通信業",
+   "ok": true,
+   "reason": "",
+   "date": "2026-12-10",
+   "close": 12440.0,
+   "sma20": 12413.5,
+   "sma50": 11772.4,
+   "sma200": 11109.6,
+   "sma200_20ago": 11045.75,
+   "high_52w": 13450.0,
+   "high_3m": 12840.0,
+   "pct_from_52w_high": -0.0751,
+   "ret_6m": 0.216,
+   "rs_raw": 0.1241,
+   "vol_ratio": 0.5291,
+   "turnover_20d": 375431200.0,
+   "trend_ok": true,
+   "trend_detail": {
+    "sma50_gt_sma200": true,
+    "close_gt_sma50": true,
+    "sma200_rising": true,
+    "within_15pct_of_52w_high": true,
+    "rs_beats_benchmark": true
+   },
+   "triggers": [],
+   "breakout_level": null,
+   "breakout_date": null,
+   "entry_limit": null,
+   "chase_ok": null,
+   "stop_8pct": 11444.8,
+   "stop_struct": 12289.365,
+   "stop_struct_dist": 0.0121,
+   "flags": [
+    "fin_unknown"
+   ],
+   "rsi14": 55.2884,
+   "macd": 184.1454,
+   "macd_signal": 234.0272,
+   "macd_hist": -49.8818,
+   "macd_hist_3d": -23.5118,
+   "bb_pctb": 0.5322,
+   "pct_above_sma200": 0.1198,
+   "day_range_pos": 0.3182,
+   "atr14": 293.9198,
+   "atr_pct": 0.0236,
+   "stop_atr_mult": 3.386,
+   "gap_date": null,
+   "gap_pct": null,
+   "gap_held": null,
+   "base_depth": 0.1885,
+   "base_vol_dryup": 0.8684,
+   "base_range_contraction": 0.6513,
+   "range10": 0.0284,
+   "updown_vol_50": 1.0108,
+   "plus": [],
+   "market_cap": 170971441400.0,
+   "liquidity_ok": true,
+   "next_earnings": null,
+   "bdays_to_earnings": null,
+   "rev_yoy": null,
+   "op_income_yoy": null,
+   "fin_quarter": null,
+   "rs_rating": 71,
+   "checks": {
+    "liquidity": true,
+    "not_excluded": true,
+    "trigger": false,
+    "chase_ok": false,
+    "fundamentals": true,
+    "earnings_ok": true,
+    "backtest_rules": true,
+    "validated_trigger": false
+   },
+   "rank_hint": "B",
+   "rs_excess": 0.2371
+  },
+  {
    "ticker": "7988.T",
    "code": "7988",
    "name": "ニフコ",
@@ -6605,87 +6683,6 @@
    },
    "rank_hint": "B",
    "rs_excess": 0.1453
-  },
-  {
-   "ticker": "4956.T",
-   "code": "4956",
-   "name": "コニシ",
-   "market": "プライム",
-   "sector": "化学",
-   "ok": true,
-   "reason": "",
-   "date": "2026-12-10",
-   "close": 1512.0,
-   "sma20": 1508.2,
-   "sma50": 1510.64,
-   "sma200": 1447.27,
-   "sma200_20ago": 1431.42,
-   "high_52w": 1667.0,
-   "high_3m": 1667.0,
-   "pct_from_52w_high": -0.093,
-   "ret_6m": 0.0815,
-   "rs_raw": 0.0763,
-   "vol_ratio": 1.5653,
-   "turnover_20d": 303239860.0,
-   "trend_ok": true,
-   "trend_detail": {
-    "sma50_gt_sma200": true,
-    "close_gt_sma50": true,
-    "sma200_rising": true,
-    "within_15pct_of_52w_high": true,
-    "rs_beats_benchmark": true
-   },
-   "triggers": [],
-   "breakout_level": null,
-   "breakout_date": null,
-   "entry_limit": null,
-   "chase_ok": null,
-   "stop_8pct": 1391.04,
-   "stop_struct": 1493.118,
-   "stop_struct_dist": 0.0125,
-   "flags": [
-    "fin_unknown"
-   ],
-   "rsi14": 52.3311,
-   "macd": -15.0106,
-   "macd_signal": -14.3626,
-   "macd_hist": -0.648,
-   "macd_hist_3d": 7.6212,
-   "bb_pctb": 0.5174,
-   "pct_above_sma200": 0.0447,
-   "day_range_pos": 0.7143,
-   "atr14": 37.8603,
-   "atr_pct": 0.025,
-   "stop_atr_mult": 3.1949,
-   "gap_date": null,
-   "gap_pct": null,
-   "gap_held": null,
-   "base_depth": 0.1446,
-   "base_vol_dryup": 1.2417,
-   "base_range_contraction": 0.6543,
-   "range10": 0.0385,
-   "updown_vol_50": 1.0502,
-   "plus": [],
-   "market_cap": 92159792928.0,
-   "liquidity_ok": true,
-   "next_earnings": null,
-   "bdays_to_earnings": null,
-   "rev_yoy": null,
-   "op_income_yoy": null,
-   "fin_quarter": null,
-   "rs_rating": 62,
-   "checks": {
-    "liquidity": true,
-    "not_excluded": true,
-    "trigger": false,
-    "chase_ok": false,
-    "fundamentals": true,
-    "earnings_ok": true,
-    "backtest_rules": true,
-    "validated_trigger": false
-   },
-   "rank_hint": "B",
-   "rs_excess": 0.1026
   }
  ]
 }
