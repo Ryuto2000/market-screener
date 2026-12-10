@@ -1,8 +1,7 @@
 warning: no symbol table found at https://en.wikipedia.org/wiki/Nasdaq-100
 universe: 903
-Crumb fetch rate-limited (HTTP 429), continuing without crumb
 downloaded 1/1
-benchmark last bars: ['2026-12-04', '2026-12-07', '2026-12-08']
+benchmark last bars: ['2026-12-07', '2026-12-08', '2026-12-09']
 downloaded 1/1
 downloaded 150/918
 downloaded 300/918
@@ -24,10 +23,10 @@ $TXCP[35]: No data found, symbol may be delisted
 patch failed TXCP[35]: Invalid comparison between dtype=datetime64[us, America/New_York] and Timestamp
 downloaded 900/918
 downloaded 918/918
-last bar dates: {'2026-12-08': 902}
+last bar dates: {'2026-12-09': 902}
 liquid & enough history: 898
-regime: {'benchmark_close': 724.3599853515625, 'benchmark_sma50': 752.0645959472656, 'benchmark_sma200': 735.0181494140625, 'benchmark_state': 'mixed', 'pct_above_sma50': 54.7, 'pct_above_sma200': 51.7, 'pct_trend_template': 28.4, 'benchmark_distribution_days_25': 8, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
-trend + RS pass: 255
+regime: {'benchmark_close': 724.75, 'benchmark_sma50': 751.275595703125, 'benchmark_sma200': 735.2051495361328, 'benchmark_state': 'mixed', 'pct_above_sma50': 54.2, 'pct_above_sma200': 51.8, 'pct_trend_template': 27.5, 'benchmark_distribution_days_25': 8, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+trend + RS pass: 247
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
@@ -275,9 +274,6 @@ HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","descri
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-fundamentals known: 0/255
+fundamentals known: 0/247
 price table: 918 tickers
 done: A=0 B=0 errors=0
