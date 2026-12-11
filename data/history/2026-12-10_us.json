@@ -1,0 +1,16 @@
+{
+ "generated_at": "2026-12-11T11:35:20+00:00",
+ "market": "us",
+ "data_date": "2026-12-10",
+ "benchmark": {
+  "ticker": "SPY",
+  "name": "S&P 500 (SPY)",
+  "ret_6m": -0.0464
+ },
+ "counts": {
+  "A": 0,
+  "B": 0
+ },
+ "A": [],
+ "B": []
+}
