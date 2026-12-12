@@ -1,786 +1,786 @@
 {
- "generated_at": "2026-12-05T11:33:32+00:00",
+ "generated_at": "2026-12-12T17:49:03+00:00",
  "market": "jp",
- "signals": 2614,
+ "signals": 2611,
  "note": "signals passing screener/rules.py; no fees; returns on the initial position",
  "results": {
   "intraday": {
    "current vs previous": {
     "current: BE +1% at +8%, high -10%, add 0.5x": {
-     "n": 2614,
-     "win_rate": 0.401,
-     "avg_win": 0.2147,
-     "avg_loss": -0.0689,
-     "expectancy": 0.0449,
-     "profit_factor": 2.09,
-     "days_median": 32.0,
+     "n": 2611,
+     "win_rate": 0.4,
+     "avg_win": 0.2144,
+     "avg_loss": -0.0688,
+     "expectancy": 0.0444,
+     "profit_factor": 2.08,
+     "days_median": 31.0,
      "by_year": {
-      "2022": -0.0304,
+      "2022": -0.0337,
       "2023": 0.0481,
       "2024": -0.0014,
       "2025": 0.1221,
-      "2026": -0.0038
+      "2026": -0.0065
      },
      "added_share": 0.526,
-     "add_lot_mean": 0.0173,
-     "add_lot_win": 0.422
+     "add_lot_mean": 0.0171,
+     "add_lot_win": 0.419
     },
     "previous (until 2026-10-18): BE 0%, 1/3 at +16%, 15% trail": {
-     "n": 2614,
+     "n": 2611,
      "win_rate": 0.373,
-     "avg_win": 0.188,
+     "avg_win": 0.1874,
      "avg_loss": -0.0599,
-     "expectancy": 0.0327,
-     "profit_factor": 1.87,
+     "expectancy": 0.0323,
+     "profit_factor": 1.86,
      "days_median": 36.0,
      "by_year": {
-      "2022": -0.0171,
+      "2022": -0.0204,
       "2023": 0.041,
       "2024": 0.0017,
       "2025": 0.0794,
-      "2026": -0.0022
+      "2026": -0.0043
      }
     },
     "current without the add-on": {
-     "n": 2614,
-     "win_rate": 0.545,
-     "avg_win": 0.1336,
+     "n": 2611,
+     "win_rate": 0.544,
+     "avg_win": 0.1332,
      "avg_loss": -0.0812,
-     "expectancy": 0.0358,
-     "profit_factor": 1.97,
-     "days_median": 32.0,
+     "expectancy": 0.0354,
+     "profit_factor": 1.96,
+     "days_median": 31.0,
      "by_year": {
-      "2022": -0.0267,
+      "2022": -0.0299,
       "2023": 0.0411,
       "2024": 0.0003,
-      "2025": 0.0912,
-      "2026": 0.0004
+      "2025": 0.0911,
+      "2026": -0.0018
      }
     }
    },
    "stop width": {
     "stop -6%": {
-     "n": 2614,
-     "win_rate": 0.343,
-     "avg_win": 0.2211,
-     "avg_loss": -0.0563,
-     "expectancy": 0.0389,
-     "profit_factor": 2.05,
+     "n": 2611,
+     "win_rate": 0.342,
+     "avg_win": 0.2208,
+     "avg_loss": -0.0562,
+     "expectancy": 0.0385,
+     "profit_factor": 2.04,
      "days_median": 21.0,
      "by_year": {
-      "2022": -0.0286,
+      "2022": -0.0305,
       "2023": 0.0364,
       "2024": 0.0011,
       "2025": 0.1088,
-      "2026": -0.0022
+      "2026": -0.0047
      },
-     "added_share": 0.443,
-     "add_lot_mean": 0.0197,
-     "add_lot_win": 0.434
+     "added_share": 0.444,
+     "add_lot_mean": 0.0195,
+     "add_lot_win": 0.431
     },
     "stop -10%": {
-     "n": 2614,
-     "win_rate": 0.438,
-     "avg_win": 0.2127,
-     "avg_loss": -0.0796,
-     "expectancy": 0.0483,
+     "n": 2611,
+     "win_rate": 0.437,
+     "avg_win": 0.2124,
+     "avg_loss": -0.0794,
+     "expectancy": 0.0481,
      "profit_factor": 2.08,
      "days_median": 39.0,
      "by_year": {
-      "2022": -0.0242,
+      "2022": -0.0142,
       "2023": 0.0569,
       "2024": -0.0068,
       "2025": 0.1307,
-      "2026": -0.0058
+      "2026": -0.0088
      },
-     "added_share": 0.575,
-     "add_lot_mean": 0.0164,
-     "add_lot_win": 0.414
+     "added_share": 0.576,
+     "add_lot_mean": 0.0162,
+     "add_lot_win": 0.412
     },
     "stop -12%": {
-     "n": 2614,
-     "win_rate": 0.466,
+     "n": 2611,
+     "win_rate": 0.465,
      "avg_win": 0.2115,
-     "avg_loss": -0.0893,
-     "expectancy": 0.0509,
-     "profit_factor": 2.07,
+     "avg_loss": -0.0891,
+     "expectancy": 0.0505,
+     "profit_factor": 2.06,
      "days_median": 44.0,
      "by_year": {
-      "2022": -0.0122,
+      "2022": -0.0056,
       "2023": 0.0664,
       "2024": -0.012,
       "2025": 0.1345,
-      "2026": -0.0076
+      "2026": -0.0107
      },
-     "added_share": 0.612,
-     "add_lot_mean": 0.016,
-     "add_lot_win": 0.414
+     "added_share": 0.613,
+     "add_lot_mean": 0.0159,
+     "add_lot_win": 0.412
     }
    },
    "break-even": {
     "BE +0%": {
-     "n": 2614,
-     "win_rate": 0.395,
-     "avg_win": 0.2242,
+     "n": 2611,
+     "win_rate": 0.394,
+     "avg_win": 0.224,
      "avg_loss": -0.0698,
-     "expectancy": 0.0463,
-     "profit_factor": 2.1,
+     "expectancy": 0.0459,
+     "profit_factor": 2.08,
      "days_median": 32.0,
      "by_year": {
-      "2022": -0.0308,
+      "2022": -0.0342,
       "2023": 0.0494,
       "2024": -0.0009,
       "2025": 0.1261,
-      "2026": -0.0045
+      "2026": -0.0073
      },
-     "added_share": 0.528,
-     "add_lot_mean": 0.018,
-     "add_lot_win": 0.431
+     "added_share": 0.529,
+     "add_lot_mean": 0.0179,
+     "add_lot_win": 0.428
     },
     "BE +2%": {
-     "n": 2614,
-     "win_rate": 0.394,
-     "avg_win": 0.2081,
+     "n": 2611,
+     "win_rate": 0.393,
+     "avg_win": 0.2077,
      "avg_loss": -0.0658,
-     "expectancy": 0.0421,
-     "profit_factor": 2.05,
-     "days_median": 31.0,
+     "expectancy": 0.0417,
+     "profit_factor": 2.04,
+     "days_median": 30.0,
      "by_year": {
-      "2022": -0.0323,
+      "2022": -0.034,
       "2023": 0.0445,
       "2024": -0.0013,
       "2025": 0.1144,
-      "2026": -0.0024
+      "2026": -0.0049
      },
      "added_share": 0.523,
-     "add_lot_mean": 0.0157,
-     "add_lot_win": 0.406
+     "add_lot_mean": 0.0156,
+     "add_lot_win": 0.404
     },
     "BE +3% after +10%": {
-     "n": 2614,
-     "win_rate": 0.41,
-     "avg_win": 0.2108,
-     "avg_loss": -0.0706,
-     "expectancy": 0.0447,
-     "profit_factor": 2.07,
+     "n": 2611,
+     "win_rate": 0.408,
+     "avg_win": 0.2106,
+     "avg_loss": -0.0705,
+     "expectancy": 0.0443,
+     "profit_factor": 2.06,
      "days_median": 33.0,
      "by_year": {
-      "2022": -0.0347,
+      "2022": -0.0372,
       "2023": 0.052,
       "2024": -0.0028,
       "2025": 0.1189,
-      "2026": -0.0038
+      "2026": -0.0067
      },
-     "added_share": 0.482,
-     "add_lot_mean": 0.0163,
-     "add_lot_win": 0.412
+     "added_share": 0.483,
+     "add_lot_mean": 0.0161,
+     "add_lot_win": 0.41
     }
    },
    "trailing stop from the high": {
     "high -7%": {
-     "n": 2614,
-     "win_rate": 0.492,
-     "avg_win": 0.1377,
-     "avg_loss": -0.0742,
-     "expectancy": 0.0302,
-     "profit_factor": 1.8,
+     "n": 2611,
+     "win_rate": 0.491,
+     "avg_win": 0.1372,
+     "avg_loss": -0.0741,
+     "expectancy": 0.0297,
+     "profit_factor": 1.79,
      "days_median": 26.0,
      "by_year": {
-      "2022": -0.0234,
+      "2022": -0.0278,
       "2023": 0.0288,
       "2024": 0.0023,
       "2025": 0.0801,
-      "2026": 0.002
+      "2026": -0.0003
      },
      "added_share": 0.52,
-     "add_lot_mean": 0.0082,
-     "add_lot_win": 0.397
+     "add_lot_mean": 0.0081,
+     "add_lot_win": 0.394
     },
     "high -8%": {
-     "n": 2614,
-     "win_rate": 0.452,
-     "avg_win": 0.1664,
-     "avg_loss": -0.0709,
-     "expectancy": 0.0364,
-     "profit_factor": 1.94,
-     "days_median": 28.0,
+     "n": 2611,
+     "win_rate": 0.451,
+     "avg_win": 0.166,
+     "avg_loss": -0.0708,
+     "expectancy": 0.0359,
+     "profit_factor": 1.92,
+     "days_median": 27.0,
      "by_year": {
-      "2022": -0.0296,
+      "2022": -0.0338,
       "2023": 0.0349,
       "2024": 0.0032,
       "2025": 0.0983,
-      "2026": -0.0005
+      "2026": -0.0032
      },
      "added_share": 0.523,
-     "add_lot_mean": 0.0121,
-     "add_lot_win": 0.405
+     "add_lot_mean": 0.0119,
+     "add_lot_win": 0.403
     },
     "high -12%": {
-     "n": 2614,
-     "win_rate": 0.358,
-     "avg_win": 0.2601,
+     "n": 2611,
+     "win_rate": 0.357,
+     "avg_win": 0.2595,
      "avg_loss": -0.0673,
-     "expectancy": 0.05,
-     "profit_factor": 2.16,
+     "expectancy": 0.0495,
+     "profit_factor": 2.14,
      "days_median": 34.0,
      "by_year": {
-      "2022": -0.0218,
+      "2022": -0.026,
       "2023": 0.0621,
       "2024": -0.0029,
       "2025": 0.1309,
-      "2026": -0.0099
+      "2026": -0.0127
      },
-     "added_share": 0.526,
-     "add_lot_mean": 0.0205,
-     "add_lot_win": 0.414
+     "added_share": 0.527,
+     "add_lot_mean": 0.0203,
+     "add_lot_win": 0.41
     },
     "high -15%": {
-     "n": 2614,
-     "win_rate": 0.312,
-     "avg_win": 0.3235,
+     "n": 2611,
+     "win_rate": 0.31,
+     "avg_win": 0.3227,
      "avg_loss": -0.0666,
-     "expectancy": 0.055,
-     "profit_factor": 2.2,
+     "expectancy": 0.0542,
+     "profit_factor": 2.18,
      "days_median": 36.0,
      "by_year": {
-      "2022": -0.0132,
+      "2022": -0.0217,
       "2023": 0.0712,
       "2024": -0.008,
       "2025": 0.1465,
-      "2026": -0.0147
+      "2026": -0.0181
      },
-     "added_share": 0.526,
-     "add_lot_mean": 0.0236,
-     "add_lot_win": 0.392
+     "added_share": 0.527,
+     "add_lot_mean": 0.0233,
+     "add_lot_win": 0.388
     }
    },
    "add-on": {
     "add 1x": {
-     "n": 2614,
-     "win_rate": 0.358,
-     "avg_win": 0.2855,
-     "avg_loss": -0.0754,
-     "expectancy": 0.054,
-     "profit_factor": 2.12,
-     "days_median": 32.0,
+     "n": 2611,
+     "win_rate": 0.356,
+     "avg_win": 0.2861,
+     "avg_loss": -0.0752,
+     "expectancy": 0.0534,
+     "profit_factor": 2.1,
+     "days_median": 31.0,
      "by_year": {
-      "2022": -0.034,
+      "2022": -0.0376,
       "2023": 0.0551,
       "2024": -0.0032,
       "2025": 0.1531,
-      "2026": -0.008
+      "2026": -0.0112
      },
      "added_share": 0.526,
-     "add_lot_mean": 0.0345,
-     "add_lot_win": 0.422
+     "add_lot_mean": 0.0342,
+     "add_lot_win": 0.419
     },
     "add 0.33x": {
-     "n": 2614,
-     "win_rate": 0.421,
-     "avg_win": 0.1926,
-     "avg_loss": -0.0678,
-     "expectancy": 0.0419,
-     "profit_factor": 2.07,
-     "days_median": 32.0,
+     "n": 2611,
+     "win_rate": 0.42,
+     "avg_win": 0.1923,
+     "avg_loss": -0.0677,
+     "expectancy": 0.0414,
+     "profit_factor": 2.06,
+     "days_median": 31.0,
      "by_year": {
-      "2022": -0.0291,
+      "2022": -0.0325,
       "2023": 0.0458,
       "2024": -0.0009,
       "2025": 0.1118,
-      "2026": -0.0024
+      "2026": -0.005
      },
      "added_share": 0.526,
-     "add_lot_mean": 0.0115,
-     "add_lot_win": 0.422
+     "add_lot_mean": 0.0114,
+     "add_lot_win": 0.419
     },
     "add on re-break (pullback >= 5%)": {
-     "n": 2614,
-     "win_rate": 0.534,
-     "avg_win": 0.1433,
+     "n": 2611,
+     "win_rate": 0.533,
+     "avg_win": 0.1429,
      "avg_loss": -0.08,
-     "expectancy": 0.0391,
-     "profit_factor": 2.05,
-     "days_median": 32.0,
+     "expectancy": 0.0388,
+     "profit_factor": 2.04,
+     "days_median": 31.0,
      "by_year": {
-      "2022": -0.0298,
+      "2022": -0.0322,
       "2023": 0.0456,
       "2024": -0.002,
-      "2025": 0.1012,
-      "2026": 0.0
+      "2025": 0.1011,
+      "2026": -0.0023
      },
-     "added_share": 0.152,
-     "add_lot_mean": 0.0218,
-     "add_lot_win": 0.486
+     "added_share": 0.151,
+     "add_lot_mean": 0.0221,
+     "add_lot_win": 0.485
     }
    },
    "earnings (estimated dates; the other rows ignore earnings)": {
     "current rule: sell before earnings unless stop >= entry +1%": {
-     "n": 2614,
-     "win_rate": 0.429,
+     "n": 2611,
+     "win_rate": 0.427,
      "avg_win": 0.1539,
      "avg_loss": -0.0618,
-     "expectancy": 0.0308,
-     "profit_factor": 1.87,
+     "expectancy": 0.0304,
+     "profit_factor": 1.86,
      "days_median": 24.0,
      "by_year": {
-      "2022": -0.0277,
+      "2022": -0.0304,
       "2023": 0.0311,
       "2024": -0.0004,
       "2025": 0.0864,
-      "2026": -0.0031
+      "2026": -0.0056
      },
      "added_share": 0.386,
-     "add_lot_mean": 0.016,
-     "add_lot_win": 0.432
+     "add_lot_mean": 0.0158,
+     "add_lot_win": 0.429
     },
     "sell before every earnings (rule until 2026-10-19 for odd lots)": {
-     "n": 2614,
-     "win_rate": 0.451,
-     "avg_win": 0.1281,
+     "n": 2611,
+     "win_rate": 0.449,
+     "avg_win": 0.128,
      "avg_loss": -0.0628,
-     "expectancy": 0.0232,
-     "profit_factor": 1.67,
+     "expectancy": 0.0228,
+     "profit_factor": 1.66,
      "days_median": 23.0,
      "by_year": {
-      "2022": -0.0286,
+      "2022": -0.0313,
       "2023": 0.0249,
       "2024": -0.0044,
       "2025": 0.0687,
-      "2026": -0.0036
+      "2026": -0.0061
      },
      "added_share": 0.373,
-     "add_lot_mean": 0.0099,
-     "add_lot_win": 0.463
+     "add_lot_mean": 0.0097,
+     "add_lot_win": 0.459
     }
    },
    "profit taking": {
     "1/3 at +16% as well": {
-     "n": 2614,
-     "win_rate": 0.404,
-     "avg_win": 0.1975,
-     "avg_loss": -0.0691,
-     "expectancy": 0.0387,
-     "profit_factor": 1.94,
+     "n": 2611,
+     "win_rate": 0.403,
+     "avg_win": 0.1971,
+     "avg_loss": -0.069,
+     "expectancy": 0.0382,
+     "profit_factor": 1.93,
      "days_median": 31.0,
      "by_year": {
-      "2022": -0.0208,
+      "2022": -0.0267,
       "2023": 0.0436,
       "2024": 0.0031,
       "2025": 0.0966,
-      "2026": -0.0001
+      "2026": -0.0026
      },
      "added_share": 0.526,
-     "add_lot_mean": 0.0133,
-     "add_lot_win": 0.533
+     "add_lot_mean": 0.0131,
+     "add_lot_win": 0.529
     },
     "1/3 at +30%": {
-     "n": 2614,
-     "win_rate": 0.401,
-     "avg_win": 0.2102,
-     "avg_loss": -0.0689,
-     "expectancy": 0.0431,
-     "profit_factor": 2.05,
-     "days_median": 32.0,
+     "n": 2611,
+     "win_rate": 0.4,
+     "avg_win": 0.21,
+     "avg_loss": -0.0688,
+     "expectancy": 0.0427,
+     "profit_factor": 2.03,
+     "days_median": 31.0,
      "by_year": {
-      "2022": -0.0285,
+      "2022": -0.0316,
       "2023": 0.0467,
       "2024": 0.0004,
-      "2025": 0.1143,
-      "2026": -0.0024
+      "2025": 0.1142,
+      "2026": -0.0051
      },
      "added_share": 0.526,
-     "add_lot_mean": 0.0161,
-     "add_lot_win": 0.424
+     "add_lot_mean": 0.016,
+     "add_lot_win": 0.421
     }
    }
   },
   "close": {
    "current vs previous": {
     "current: BE +1% at +8%, high -10%, add 0.5x": {
-     "n": 2614,
-     "win_rate": 0.41,
-     "avg_win": 0.25,
-     "avg_loss": -0.0813,
-     "expectancy": 0.0546,
-     "profit_factor": 2.14,
+     "n": 2611,
+     "win_rate": 0.409,
+     "avg_win": 0.2494,
+     "avg_loss": -0.0812,
+     "expectancy": 0.054,
+     "profit_factor": 2.13,
      "days_median": 39.0,
      "by_year": {
-      "2022": -0.0326,
+      "2022": -0.0349,
       "2023": 0.0586,
       "2024": -0.0132,
-      "2025": 0.1527,
-      "2026": 0.0015
+      "2025": 0.1526,
+      "2026": -0.0019
      },
-     "added_share": 0.558,
-     "add_lot_mean": 0.0214,
-     "add_lot_win": 0.432
+     "added_share": 0.559,
+     "add_lot_mean": 0.0212,
+     "add_lot_win": 0.428
     },
     "previous (until 2026-10-18): BE 0%, 1/3 at +16%, 15% trail": {
-     "n": 2614,
+     "n": 2611,
      "win_rate": 0.453,
-     "avg_win": 0.1762,
-     "avg_loss": -0.0786,
-     "expectancy": 0.0368,
-     "profit_factor": 1.86,
+     "avg_win": 0.1756,
+     "avg_loss": -0.0785,
+     "expectancy": 0.0365,
+     "profit_factor": 1.85,
      "days_median": 44.0,
      "by_year": {
-      "2022": -0.0175,
+      "2022": -0.0168,
       "2023": 0.0478,
       "2024": -0.0113,
       "2025": 0.0922,
-      "2026": 0.0064
+      "2026": 0.0039
      }
     },
     "current without the add-on": {
-     "n": 2614,
-     "win_rate": 0.515,
-     "avg_win": 0.1626,
+     "n": 2611,
+     "win_rate": 0.514,
+     "avg_win": 0.162,
      "avg_loss": -0.0846,
-     "expectancy": 0.0426,
-     "profit_factor": 2.04,
+     "expectancy": 0.0422,
+     "profit_factor": 2.03,
      "days_median": 39.0,
      "by_year": {
-      "2022": -0.029,
+      "2022": -0.0303,
       "2023": 0.0495,
       "2024": -0.0093,
-      "2025": 0.1121,
-      "2026": 0.005
+      "2025": 0.112,
+      "2026": 0.0022
      }
     }
    },
    "stop width": {
     "stop -6%": {
-     "n": 2614,
-     "win_rate": 0.362,
-     "avg_win": 0.2561,
+     "n": 2611,
+     "win_rate": 0.361,
+     "avg_win": 0.2555,
      "avg_loss": -0.0681,
-     "expectancy": 0.0492,
-     "profit_factor": 2.13,
+     "expectancy": 0.0488,
+     "profit_factor": 2.12,
      "days_median": 29.0,
      "by_year": {
-      "2022": -0.0332,
+      "2022": -0.0373,
       "2023": 0.0457,
       "2024": -0.0064,
       "2025": 0.1417,
-      "2026": 0.0005
+      "2026": -0.0024
      },
      "added_share": 0.491,
-     "add_lot_mean": 0.0235,
-     "add_lot_win": 0.441
+     "add_lot_mean": 0.0232,
+     "add_lot_win": 0.437
     },
     "stop -10%": {
-     "n": 2614,
-     "win_rate": 0.438,
-     "avg_win": 0.2466,
-     "avg_loss": -0.0922,
-     "expectancy": 0.0561,
-     "profit_factor": 2.08,
+     "n": 2611,
+     "win_rate": 0.437,
+     "avg_win": 0.2464,
+     "avg_loss": -0.092,
+     "expectancy": 0.0557,
+     "profit_factor": 2.07,
      "days_median": 45.0,
      "by_year": {
-      "2022": -0.0035,
+      "2022": 0.0087,
       "2023": 0.0656,
       "2024": -0.0199,
       "2025": 0.156,
-      "2026": -0.0022
+      "2026": -0.0056
      },
-     "added_share": 0.601,
-     "add_lot_mean": 0.0199,
-     "add_lot_win": 0.425
+     "added_share": 0.602,
+     "add_lot_mean": 0.0197,
+     "add_lot_win": 0.421
     },
     "stop -12%": {
-     "n": 2614,
-     "win_rate": 0.466,
-     "avg_win": 0.2464,
-     "avg_loss": -0.1002,
-     "expectancy": 0.0612,
-     "profit_factor": 2.14,
-     "days_median": 53.5,
+     "n": 2611,
+     "win_rate": 0.463,
+     "avg_win": 0.2466,
+     "avg_loss": -0.1,
+     "expectancy": 0.0606,
+     "profit_factor": 2.13,
+     "days_median": 53.0,
      "by_year": {
-      "2022": 0.0126,
+      "2022": 0.0238,
       "2023": 0.0781,
       "2024": -0.0258,
       "2025": 0.1635,
-      "2026": -0.0003
+      "2026": -0.0043
      },
-     "added_share": 0.636,
-     "add_lot_mean": 0.0201,
-     "add_lot_win": 0.427
+     "added_share": 0.637,
+     "add_lot_mean": 0.0199,
+     "add_lot_win": 0.423
     }
    },
    "break-even": {
     "BE +0%": {
-     "n": 2614,
-     "win_rate": 0.412,
-     "avg_win": 0.2532,
+     "n": 2611,
+     "win_rate": 0.411,
+     "avg_win": 0.2527,
      "avg_loss": -0.0836,
-     "expectancy": 0.0553,
-     "profit_factor": 2.12,
-     "days_median": 40.0,
+     "expectancy": 0.0548,
+     "profit_factor": 2.11,
+     "days_median": 39.0,
      "by_year": {
-      "2022": -0.0326,
+      "2022": -0.0349,
       "2023": 0.0612,
       "2024": -0.0152,
-      "2025": 0.1529,
-      "2026": 0.0034
+      "2025": 0.1528,
+      "2026": 0.0
      },
-     "added_share": 0.559,
-     "add_lot_mean": 0.0219,
-     "add_lot_win": 0.44
+     "added_share": 0.56,
+     "add_lot_mean": 0.0216,
+     "add_lot_win": 0.435
     },
     "BE +2%": {
-     "n": 2614,
-     "win_rate": 0.41,
-     "avg_win": 0.2413,
-     "avg_loss": -0.0796,
-     "expectancy": 0.052,
-     "profit_factor": 2.11,
+     "n": 2611,
+     "win_rate": 0.409,
+     "avg_win": 0.2408,
+     "avg_loss": -0.0795,
+     "expectancy": 0.0515,
+     "profit_factor": 2.1,
      "days_median": 38.0,
      "by_year": {
-      "2022": -0.0317,
+      "2022": -0.0332,
       "2023": 0.0581,
       "2024": -0.0138,
       "2025": 0.1444,
-      "2026": 0.0013
+      "2026": -0.0021
      },
-     "added_share": 0.555,
-     "add_lot_mean": 0.0201,
-     "add_lot_win": 0.421
+     "added_share": 0.556,
+     "add_lot_mean": 0.0198,
+     "add_lot_win": 0.416
     },
     "BE +3% after +10%": {
-     "n": 2614,
-     "win_rate": 0.421,
-     "avg_win": 0.2454,
-     "avg_loss": -0.0833,
-     "expectancy": 0.0552,
-     "profit_factor": 2.14,
+     "n": 2611,
+     "win_rate": 0.42,
+     "avg_win": 0.245,
+     "avg_loss": -0.0831,
+     "expectancy": 0.0546,
+     "profit_factor": 2.13,
      "days_median": 41.0,
      "by_year": {
-      "2022": -0.0363,
+      "2022": -0.0376,
       "2023": 0.0662,
       "2024": -0.0169,
-      "2025": 0.1481,
-      "2026": 0.0047
+      "2025": 0.148,
+      "2026": 0.001
      },
-     "added_share": 0.517,
-     "add_lot_mean": 0.0207,
-     "add_lot_win": 0.437
+     "added_share": 0.518,
+     "add_lot_mean": 0.0204,
+     "add_lot_win": 0.433
     }
    },
    "trailing stop from the high": {
     "high -7%": {
-     "n": 2614,
-     "win_rate": 0.482,
-     "avg_win": 0.1724,
-     "avg_loss": -0.0828,
-     "expectancy": 0.0403,
-     "profit_factor": 1.94,
-     "days_median": 34.0,
+     "n": 2611,
+     "win_rate": 0.481,
+     "avg_win": 0.1718,
+     "avg_loss": -0.0827,
+     "expectancy": 0.0398,
+     "profit_factor": 1.93,
+     "days_median": 33.0,
      "by_year": {
-      "2022": -0.0301,
+      "2022": -0.0324,
       "2023": 0.0424,
       "2024": -0.003,
       "2025": 0.1056,
-      "2026": 0.0055
+      "2026": 0.0025
      },
-     "added_share": 0.554,
-     "add_lot_mean": 0.0131,
-     "add_lot_win": 0.43
+     "added_share": 0.555,
+     "add_lot_mean": 0.0129,
+     "add_lot_win": 0.427
     },
     "high -8%": {
-     "n": 2614,
-     "win_rate": 0.456,
-     "avg_win": 0.2035,
+     "n": 2611,
+     "win_rate": 0.455,
+     "avg_win": 0.203,
      "avg_loss": -0.0817,
-     "expectancy": 0.0482,
-     "profit_factor": 2.08,
+     "expectancy": 0.0477,
+     "profit_factor": 2.07,
      "days_median": 36.0,
      "by_year": {
-      "2022": -0.0303,
+      "2022": -0.0319,
       "2023": 0.0516,
       "2024": -0.0043,
       "2025": 0.1268,
-      "2026": 0.0047
+      "2026": 0.0016
      },
-     "added_share": 0.556,
-     "add_lot_mean": 0.0178,
-     "add_lot_win": 0.437
+     "added_share": 0.557,
+     "add_lot_mean": 0.0176,
+     "add_lot_win": 0.433
     },
     "high -12%": {
-     "n": 2614,
-     "win_rate": 0.368,
-     "avg_win": 0.2902,
-     "avg_loss": -0.0804,
-     "expectancy": 0.056,
-     "profit_factor": 2.1,
+     "n": 2611,
+     "win_rate": 0.367,
+     "avg_win": 0.2898,
+     "avg_loss": -0.0803,
+     "expectancy": 0.0555,
+     "profit_factor": 2.09,
      "days_median": 41.0,
      "by_year": {
-      "2022": -0.021,
+      "2022": -0.0231,
       "2023": 0.0611,
       "2024": -0.0215,
       "2025": 0.1662,
-      "2026": -0.0058
+      "2026": -0.0089
      },
-     "added_share": 0.559,
-     "add_lot_mean": 0.0223,
-     "add_lot_win": 0.423
+     "added_share": 0.56,
+     "add_lot_mean": 0.022,
+     "add_lot_win": 0.42
     },
     "high -15%": {
-     "n": 2614,
-     "win_rate": 0.331,
-     "avg_win": 0.368,
-     "avg_loss": -0.0808,
-     "expectancy": 0.0679,
-     "profit_factor": 2.26,
+     "n": 2611,
+     "win_rate": 0.33,
+     "avg_win": 0.367,
+     "avg_loss": -0.0807,
+     "expectancy": 0.067,
+     "profit_factor": 2.24,
      "days_median": 44.0,
      "by_year": {
-      "2022": 0.0231,
+      "2022": 0.019,
       "2023": 0.0849,
       "2024": -0.0241,
-      "2025": 0.1828,
-      "2026": -0.0062
+      "2025": 0.1826,
+      "2026": -0.0098
      },
-     "added_share": 0.559,
-     "add_lot_mean": 0.0293,
-     "add_lot_win": 0.411
+     "added_share": 0.56,
+     "add_lot_mean": 0.0288,
+     "add_lot_win": 0.408
     }
    },
    "add-on": {
     "add 1x": {
-     "n": 2614,
-     "win_rate": 0.371,
-     "avg_win": 0.333,
-     "avg_loss": -0.091,
-     "expectancy": 0.0665,
-     "profit_factor": 2.16,
+     "n": 2611,
+     "win_rate": 0.369,
+     "avg_win": 0.3338,
+     "avg_loss": -0.0907,
+     "expectancy": 0.0659,
+     "profit_factor": 2.15,
      "days_median": 39.0,
      "by_year": {
-      "2022": -0.0362,
+      "2022": -0.0395,
       "2023": 0.0678,
       "2024": -0.0172,
-      "2025": 0.1933,
-      "2026": -0.0021
+      "2025": 0.1932,
+      "2026": -0.0061
      },
-     "added_share": 0.558,
-     "add_lot_mean": 0.0429,
-     "add_lot_win": 0.432
+     "added_share": 0.559,
+     "add_lot_mean": 0.0423,
+     "add_lot_win": 0.428
     },
     "add 0.33x": {
-     "n": 2614,
-     "win_rate": 0.429,
-     "avg_win": 0.2234,
-     "avg_loss": -0.0792,
-     "expectancy": 0.0506,
-     "profit_factor": 2.12,
+     "n": 2611,
+     "win_rate": 0.428,
+     "avg_win": 0.2229,
+     "avg_loss": -0.0791,
+     "expectancy": 0.0501,
+     "profit_factor": 2.11,
      "days_median": 39.0,
      "by_year": {
-      "2022": -0.0314,
+      "2022": -0.0333,
       "2023": 0.0556,
       "2024": -0.0119,
       "2025": 0.1391,
-      "2026": 0.0026
+      "2026": -0.0005
      },
-     "added_share": 0.558,
-     "add_lot_mean": 0.0143,
-     "add_lot_win": 0.432
+     "added_share": 0.559,
+     "add_lot_mean": 0.0141,
+     "add_lot_win": 0.428
     },
     "add on re-break (pullback >= 5%)": {
-     "n": 2614,
+     "n": 2611,
      "win_rate": 0.495,
-     "avg_win": 0.1815,
+     "avg_win": 0.181,
      "avg_loss": -0.0837,
-     "expectancy": 0.0477,
-     "profit_factor": 2.13,
+     "expectancy": 0.0473,
+     "profit_factor": 2.12,
      "days_median": 39.0,
      "by_year": {
-      "2022": -0.0329,
+      "2022": -0.0336,
       "2023": 0.0555,
       "2024": -0.0131,
       "2025": 0.1285,
-      "2026": 0.0043
+      "2026": 0.0015
      },
      "added_share": 0.208,
-     "add_lot_mean": 0.0244,
-     "add_lot_win": 0.484
+     "add_lot_mean": 0.0246,
+     "add_lot_win": 0.485
     }
    },
    "earnings (estimated dates; the other rows ignore earnings)": {
     "current rule: sell before earnings unless stop >= entry +1%": {
-     "n": 2614,
-     "win_rate": 0.438,
-     "avg_win": 0.1761,
+     "n": 2611,
+     "win_rate": 0.437,
+     "avg_win": 0.176,
      "avg_loss": -0.0702,
-     "expectancy": 0.0377,
-     "profit_factor": 1.96,
+     "expectancy": 0.0372,
+     "profit_factor": 1.94,
      "days_median": 29.0,
      "by_year": {
-      "2022": -0.0301,
+      "2022": -0.0317,
       "2023": 0.0377,
       "2024": -0.0071,
-      "2025": 0.1058,
-      "2026": 0.0035
+      "2025": 0.1057,
+      "2026": 0.0006
      },
-     "added_share": 0.401,
-     "add_lot_mean": 0.0205,
-     "add_lot_win": 0.44
+     "added_share": 0.402,
+     "add_lot_mean": 0.0202,
+     "add_lot_win": 0.435
     },
     "sell before every earnings (rule until 2026-10-19 for odd lots)": {
-     "n": 2614,
-     "win_rate": 0.467,
-     "avg_win": 0.134,
+     "n": 2611,
+     "win_rate": 0.466,
+     "avg_win": 0.1338,
      "avg_loss": -0.0709,
-     "expectancy": 0.0248,
-     "profit_factor": 1.66,
+     "expectancy": 0.0244,
+     "profit_factor": 1.65,
      "days_median": 27.0,
      "by_year": {
-      "2022": -0.0323,
+      "2022": -0.0331,
       "2023": 0.0285,
       "2024": -0.0102,
       "2025": 0.0735,
-      "2026": -0.0002
+      "2026": -0.0029
      },
-     "added_share": 0.386,
-     "add_lot_mean": 0.0103,
-     "add_lot_win": 0.478
+     "added_share": 0.387,
+     "add_lot_mean": 0.0101,
+     "add_lot_win": 0.475
     }
    },
    "profit taking": {
     "1/3 at +16% as well": {
-     "n": 2614,
-     "win_rate": 0.429,
-     "avg_win": 0.2143,
+     "n": 2611,
+     "win_rate": 0.428,
+     "avg_win": 0.2137,
      "avg_loss": -0.0819,
-     "expectancy": 0.0452,
-     "profit_factor": 1.97,
+     "expectancy": 0.0447,
+     "profit_factor": 1.95,
      "days_median": 39.0,
      "by_year": {
-      "2022": -0.023,
+      "2022": -0.0269,
       "2023": 0.0501,
       "2024": -0.0055,
       "2025": 0.1173,
-      "2026": 0.005
+      "2026": 0.0021
      },
-     "added_share": 0.558,
-     "add_lot_mean": 0.0159,
-     "add_lot_win": 0.547
+     "added_share": 0.559,
+     "add_lot_mean": 0.0157,
+     "add_lot_win": 0.542
     },
     "1/3 at +30%": {
-     "n": 2614,
-     "win_rate": 0.411,
-     "avg_win": 0.2407,
-     "avg_loss": -0.0813,
-     "expectancy": 0.051,
-     "profit_factor": 2.07,
+     "n": 2611,
+     "win_rate": 0.41,
+     "avg_win": 0.2402,
+     "avg_loss": -0.0812,
+     "expectancy": 0.0505,
+     "profit_factor": 2.05,
      "days_median": 39.0,
      "by_year": {
-      "2022": -0.0305,
+      "2022": -0.0324,
       "2023": 0.0558,
       "2024": -0.0111,
-      "2025": 0.1398,
-      "2026": 0.0027
+      "2025": 0.1397,
+      "2026": -0.0004
      },
-     "added_share": 0.558,
-     "add_lot_mean": 0.0193,
-     "add_lot_win": 0.437
+     "added_share": 0.559,
+     "add_lot_mean": 0.0191,
+     "add_lot_win": 0.433
     }
    }
   }

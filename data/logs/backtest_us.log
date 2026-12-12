@@ -1,13 +1,18 @@
 warning: no symbol table found at https://en.wikipedia.org/wiki/Nasdaq-100
-11:33:38 universe: 903
+17:49:09 universe: 903
 downloaded 1/1
 downloaded 150/903
 downloaded 300/903
 downloaded 450/903
 downloaded 600/903
 downloaded 750/903
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TXCP[35]"}}}
+$TXCP[35]: No data found, symbol may be delisted
+
+1 Failed download:
+['TXCP[35]']: No data found, symbol may be delisted
 downloaded 900/903
 downloaded 903/903
-11:34:30 with history: 896
-11:35:52 scanned 500/896; signals 15144
-11:36:45 signals: 25456
+17:50:04 with history: 899
+17:52:43 scanned 500/899; signals 15199
+17:54:31 signals: 25557
