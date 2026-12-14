@@ -13,9 +13,14 @@ covers all domestic stocks listed on the TSE Prime, Standard and Growth markets.
 
 | Run | When (UTC) | Notes |
 |---|---|---|
-| Japan | 06:35 Mon–Fri (15:35 JST) | after the 15:30 close; takes about 10 minutes |
+| Japan | 06:40 Mon–Fri (15:40 JST) | after the 15:30 close; takes about 10 minutes |
 | US | 22:15 Mon–Fri | after the close in both summer and winter time |
 | Manual | Actions → `screen` → Run workflow | input `jp` or `us` |
+
+GitHub's scheduled runs can start many hours late, so the on-time runs are dispatched by `kick.yml`:
+a job that waits on the runner until each close (`tools/kick_plan.py`), dispatches `screen.yml`, and
+every 5.5 hours hands over to a fresh copy of itself. `screen.yml`'s own schedule is a fallback that
+skips itself while Tokyo is trading or when the latest close is already screened.
 
 ## What it checks
 

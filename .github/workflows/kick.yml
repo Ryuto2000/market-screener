@@ -1,0 +1,73 @@
+name: kick
+
+# Starts screen.yml right after each close: Tokyo 15:40 JST (06:40 UTC) and US 22:15 UTC, Mon-Fri
+# (tools/kick_plan.py). GitHub's scheduled runs have been starting 9-19 hours late since November
+# 2026, but a workflow_dispatch made with GITHUB_TOKEN starts within a minute. So this job waits on
+# the runner, dispatches each screen on time and, after about 5.5 hours, dispatches a fresh copy of
+# itself, so one waiting run is always alive. The schedule below only restarts the chain if it ever
+# stops: while a run is waiting, a scheduled run queues behind it (concurrency group) and is
+# cancelled by the next hand-over. Actions minutes are free on a public repository; keep it public.
+
+on:
+  schedule:
+    - cron: "17 1,5,9,13,17,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: kick
+  cancel-in-progress: false
+
+jobs:
+  kick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - name: Wait for each close, dispatch the screen, then hand over
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -u
+          end=$(( $(date +%s) + 19800 ))   # hand over after 5.5 h (job limit 350 min)
+          handled=""
+          latest() {   # data/<market>.json as on main now
+            for i in 1 2 3; do git fetch -q origin main && break; sleep 20; done
+            mkdir -p /tmp/d
+            for m in jp us; do git show origin/main:data/$m.json > /tmp/d/$m.json 2>/dev/null || true; done
+          }
+          dispatch() {   # $1 workflow file, then extra -f fields
+            wf=$1; shift
+            for i in 1 2 3; do
+              gh api -X POST "repos/$REPO/actions/workflows/$wf/dispatches" -f ref=main "$@" && return 0
+              sleep 30
+            done
+            return 1
+          }
+          while :; do
+            latest
+            read -r m t <<<"$(python3 tools/kick_plan.py next /tmp/d $handled)"
+            now=$(date +%s)
+            [ "$t" -lt "$end" ] || break
+            if [ "$t" -gt "$now" ]; then
+              echo "waiting for the $m close: $(date -u -d @$t +%FT%TZ)"
+              sleep $(( t - now ))
+              latest
+            fi
+            if python3 tools/kick_plan.py fresh /tmp/d "$m" "$t"; then
+              echo "$m already screened for this close"
+            elif dispatch screen.yml -f "inputs[market]=$m"; then
+              echo "dispatched screen ($m) at $(date -u +%FT%TZ)"
+            else
+              echo "::warning::could not dispatch screen ($m)"
+            fi
+            handled="$handled $m@$t"
+          done
+          left=$(( end - $(date +%s) ))
+          [ "$left" -gt 0 ] && sleep "$left"
+          dispatch kick.yml || { echo "::error::hand-over failed; the schedule will restart the chain"; exit 1; }
+          echo "handed over at $(date -u +%FT%TZ)"

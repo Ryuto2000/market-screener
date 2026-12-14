@@ -2,8 +2,8 @@ name: screen
 
 on:
   schedule:
-    - cron: "35 6 * * 1-5"   # JP: 15:35 JST (after the 15:30 close)
-    - cron: "15 22 * * 1-5"  # US: after the close in both summer and winter time
+    - cron: "35 6 * * 1-5"   # JP: 15:35 JST (after the 15:30 close). Fallback only: kick.yml dispatches on time
+    - cron: "15 22 * * 1-5"  # US: after the close in both summer and winter time. Fallback only
   workflow_dispatch:
     inputs:
       market:
@@ -39,8 +39,19 @@ jobs:
           else
             echo "market=us" >> "$GITHUB_OUTPUT"
           fi
-      - run: python -m pytest -q tests
+      - name: Skip a late scheduled run
+        id: skip
+        if: github.event_name == 'schedule'
+        run: |
+          # scheduled runs start hours late; kick.yml dispatches the on-time runs.
+          # Skip while Tokyo is trading (half-day bars) or when the latest close is already screened.
+          if python3 tools/kick_plan.py skip data ${{ steps.m.outputs.market }}; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"; echo "nothing to do for ${{ steps.m.outputs.market }}"
+          fi
+      - if: steps.skip.outputs.skip != '1'
+        run: python -m pytest -q tests
       - name: Screen
+        if: steps.skip.outputs.skip != '1'
         run: |
           mkdir -p data/logs
           set -o pipefail
