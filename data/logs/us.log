@@ -1,30 +1,19 @@
 warning: no symbol table found at https://en.wikipedia.org/wiki/Nasdaq-100
 universe: 903
 downloaded 1/1
-benchmark last bars: ['2026-12-09', '2026-12-10', '2026-12-11']
+benchmark last bars: ['2026-12-10', '2026-12-11', '2026-12-14']
 downloaded 1/1
 downloaded 150/918
 downloaded 300/918
 downloaded 450/918
 downloaded 600/918
 downloaded 750/918
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TXCP[35]"}}}
-$TXCP[35]: No data found, symbol may be delisted
-
-1 Failed download:
-['TXCP[35]']: No data found, symbol may be delisted
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TXCP[35]"}}}
-$TXCP[35]: No data found, symbol may be delisted
-
-1 Failed download:
-['TXCP[35]']: No data found, symbol may be delisted
-patch failed TXCP[35]: Invalid comparison between dtype=datetime64[us, America/New_York] and Timestamp
 downloaded 900/918
 downloaded 918/918
-last bar dates: {'2026-12-11': 902}
-liquid & enough history: 898
-regime: {'benchmark_close': 705.2899780273438, 'benchmark_sma50': 748.9189953613281, 'benchmark_sma200': 735.3368493652343, 'benchmark_state': 'mixed', 'pct_above_sma50': 39.9, 'pct_above_sma200': 45.0, 'pct_trend_template': 20.0, 'benchmark_distribution_days_25': 8, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
-trend + RS pass: 180
-fundamentals known: 0/180
-price table: 918 tickers
+last bar dates: {'2026-12-14': 903}
+liquid & enough history: 900
+regime: {'benchmark_close': 697.4299926757812, 'benchmark_sma50': 747.474794921875, 'benchmark_sma200': 735.3940493774414, 'benchmark_state': 'mixed', 'pct_above_sma50': 34.7, 'pct_above_sma200': 43.3, 'pct_trend_template': 17.6, 'benchmark_distribution_days_25': 8, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+trend + RS pass: 158
+fundamentals known: 0/158
+price table: 919 tickers
 done: A=0 B=0 errors=0
