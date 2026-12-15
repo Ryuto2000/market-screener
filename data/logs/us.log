@@ -1,8 +1,12 @@
 warning: no symbol table found at https://en.wikipedia.org/wiki/Nasdaq-100
 universe: 903
 downloaded 1/1
-benchmark last bars: ['2026-12-10', '2026-12-11', '2026-12-14']
+benchmark last bars: ['2026-12-11', '2026-12-14', '2026-12-15']
 downloaded 1/1
+$CB: possibly delisted; no price data found  (period=2y)
+
+1 Failed download:
+['CB']: possibly delisted; no price data found  (period=2y)
 downloaded 150/918
 downloaded 300/918
 downloaded 450/918
@@ -10,10 +14,11 @@ downloaded 600/918
 downloaded 750/918
 downloaded 900/918
 downloaded 918/918
-last bar dates: {'2026-12-14': 903}
-liquid & enough history: 900
-regime: {'benchmark_close': 697.4299926757812, 'benchmark_sma50': 747.474794921875, 'benchmark_sma200': 735.3940493774414, 'benchmark_state': 'mixed', 'pct_above_sma50': 34.7, 'pct_above_sma200': 43.3, 'pct_trend_template': 17.6, 'benchmark_distribution_days_25': 8, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
-trend + RS pass: 158
-fundamentals known: 0/158
+latest session rebuilt from 60m bars: 1, official close applied: 1
+last bar dates: {'2026-12-15': 903}
+liquid & enough history: 899
+regime: {'benchmark_close': 688.5700073242188, 'benchmark_sma50': 745.7495947265625, 'benchmark_sma200': 735.4049993896484, 'benchmark_state': 'mixed', 'pct_above_sma50': 25.9, 'pct_above_sma200': 39.7, 'pct_trend_template': 12.5, 'benchmark_distribution_days_25': 9, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+trend + RS pass: 112
+fundamentals known: 0/112
 price table: 919 tickers
 done: A=0 B=0 errors=0
