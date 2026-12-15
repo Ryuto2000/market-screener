@@ -20,7 +20,7 @@ import yfinance as yf
 from . import fetch
 from . import indicators as ind
 from . import prices as price_table
-from . import rules
+from . import jpx_earnings, rules
 from .universe import jp_universe, us_universe
 
 CFG = {
@@ -193,6 +193,10 @@ def main(market: str) -> int:
         regime["caution"] = "5+ distribution days in 25 sessions"
     log(f"regime: {regime}")
 
+    jpx_dates = jpx_earnings.schedule() if market == "jp" else {}
+    if market == "jp":
+        log(f"JPX scheduled earnings dates: {len(jpx_dates)}")
+
     trend = [(tk, m) for tk, m in rows if m.trend_ok]
     trend.sort(key=lambda x: (bool(x[1].triggers), rs_rating.get(x[0], 0)), reverse=True)
     log(f"trend + RS pass: {len(trend)}")
@@ -224,6 +228,11 @@ def main(market: str) -> int:
         else:
             rec["next_earnings"] = rec["bdays_to_earnings"] = None
             rec["rev_yoy"] = rec["op_income_yoy"] = rec["fin_quarter"] = None
+        rec["earnings_source"] = "yahoo" if rec["next_earnings"] else None
+        jd = jpx_dates.get(str(rec.get("code") or ""))
+        if jd and (not rec["next_earnings"] or jd < rec["next_earnings"]):
+            rec["next_earnings"], rec["earnings_source"] = jd, "jpx"
+            rec["bdays_to_earnings"] = bdays_until(jd)
 
         checks = {
             "liquidity": rec["liquidity_ok"],
@@ -274,6 +283,7 @@ def main(market: str) -> int:
         "note": "rank_hint is mechanical. Verify price, volume, earnings date and fundamentals before acting.",
         "market_regime": regime,
         "A": [r for r in out if r["rank_hint"] == "A"][:40],
+        "picks": rules.picks(market, [r for r in out if r["rank_hint"] == "A"]),
         "B": [r for r in out if r["rank_hint"] == "B"][:40],
         "trigger_but_failed": [r for r in out if r["triggers"] and r["rank_hint"] != "A"][:40],
         "rules_note": "A/B also require the market-specific backtest rules in screener/rules.py (see excluded_reason)",
@@ -285,7 +295,8 @@ def main(market: str) -> int:
     text = json.dumps(clean(result), ensure_ascii=False, indent=1, default=str)
     (DATA / f"{market}.json").write_text(text, encoding="utf-8")
     day = result["data_date"] or started.date().isoformat()
-    slim = {k: result[k] for k in ("generated_at", "market", "data_date", "benchmark", "counts", "A", "B")}
+    slim = {k: result[k] for k in ("generated_at", "market", "data_date", "benchmark", "counts", "market_regime",
+                                   "picks", "A", "B")}
     (DATA / "history" / f"{day}_{market}.json").write_text(
         json.dumps(clean(slim), ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     if _FIN_ERRORS:

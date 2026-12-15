@@ -197,9 +197,11 @@ def main(market: str, years: int) -> int:
     ev = pd.DataFrame(events)
     OUT.mkdir(parents=True, exist_ok=True)
     if len(ev):
-        ev["passes_rules"] = [rules.check(market, r, {"benchmark_state": r.get("regime_state"),
-                                                       "benchmark_distribution_days_25": r.get("dist_days")})[0]
-                              for r in ev.to_dict("records")]
+        def _regime(r):  # breadth50 is a fraction here; the live regime has it in percent
+            b = r.get("breadth50")
+            return {"benchmark_state": r.get("regime_state"), "benchmark_distribution_days_25": r.get("dist_days"),
+                    "pct_above_sma50": None if b is None or pd.isna(b) else 100 * float(b)}
+        ev["passes_rules"] = [rules.check(market, r, _regime(r))[0] for r in ev.to_dict("records")]
     trig = {k: stats.summarize(g[g["passes_rules"]]) for k, g in ev.groupby("trigger")} if len(ev) else {}
     by_year_trig = {k: {str(y): stats.summarize(gy) for y, gy in g[g["passes_rules"]].groupby(g["signal_date"].str[:4])}
                     for k, g in ev.groupby("trigger")} if len(ev) else {}

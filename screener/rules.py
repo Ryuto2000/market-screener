@@ -6,7 +6,15 @@ very top RS ratings (>= 95) all lowered the expectancy of the exit rules; RS ran
 help, so lower volatility ranks first. Power gaps were not supportive in Japan.
 
 US (2,649 signals): the edge after ~1% round-trip fees only survived with RS rating >= 90, the
-benchmark in an uptrend and fewer than 5 distribution days in 25 sessions.
+benchmark in an uptrend and fewer than 5 distribution days in 25 sessions. Breadth below 60% (2024-2026,
+51 signals, -3.2% after fees) is excluded as well (2026-12 review).
+
+Ranking within Japan's A list (2026-12 review): no ordering beat picking three at random per day in a
+consistent way across years (tools/pick_eval.py). Lowest-ATR-first, the earlier order, was below random in
+2024, 2025 and 2026. The order now: names with at least 20 sessions to the next earnings first (time to
+reach the +8% stage before the earnings exit), then RS rating closest to 75 (the 70-89 bands did best and
+90+ worst; close to random, above it in 4 of 5 years), then volume ratio. `picks` takes up to three from
+the top with at most one per sector.
 """
 from __future__ import annotations
 
@@ -25,6 +33,10 @@ JP_EXCLUDE_FLAGS = {"stop_inside_noise", "deep_base", "overheat"}
 JP_MAX_RS = 95
 US_MIN_RS = 90
 US_MAX_DIST_DAYS = 5
+US_MIN_BREADTH = 60.0
+RUNWAY_SESSIONS = 20
+JP_RS_CENTER = 75
+PICKS = 3
 
 
 def check(market: str, rec: dict, regime: dict | None) -> tuple[bool, str]:
@@ -47,6 +59,9 @@ def check(market: str, rec: dict, regime: dict | None) -> tuple[bool, str]:
             return False, "benchmark not in an uptrend"
         if (regime.get("benchmark_distribution_days_25") or 0) >= US_MAX_DIST_DAYS:
             return False, f"{US_MAX_DIST_DAYS}+ distribution days"
+        b = regime.get("pct_above_sma50")
+        if b is not None and b < US_MIN_BREADTH:
+            return False, f"breadth (above 50-day SMA) < {US_MIN_BREADTH:.0f}%"
     return True, ""
 
 
@@ -55,9 +70,26 @@ def rank_key(market: str, rec: dict):
     breakout = "a_breakout" in (rec.get("triggers") or [])
     fin_known = "fin_unknown" not in (rec.get("flags") or [])
     if market == "jp":
-        atr = rec.get("atr_pct")
-        return (breakout, fin_known, -(atr if atr is not None else 1.0), rec.get("vol_ratio") or 0)
+        bd = rec.get("bdays_to_earnings")
+        runway = bd is None or bd >= RUNWAY_SESSIONS
+        rs = rec.get("rs_rating")
+        return (runway, -abs((rs if rs is not None else 0) - JP_RS_CENTER), rec.get("vol_ratio") or 0)
     return (breakout, fin_known, rec.get("rs_rating") or 0, len(rec.get("triggers") or []), rec.get("vol_ratio") or 0)
+
+
+def picks(market: str, a_list: list[dict], n: int = PICKS) -> list[str]:
+    """Up to n tickers from the ranked A list, at most one per sector (sector unknown counts as unique)."""
+    out, seen = [], set()
+    for r in a_list:
+        sec = r.get("sector") or None
+        if sec and sec in seen:
+            continue
+        out.append(r["ticker"])
+        if sec:
+            seen.add(sec)
+        if len(out) >= n:
+            break
+    return out
 
 
 def tidy_signals(market: str, rec: dict) -> None:
