@@ -1,0 +1,39 @@
+name: validity
+
+# One-off analysis (tools/validity.py): runs when this analysis branch is pushed and commits the
+# results back to the same branch. Nothing here touches main.
+on:
+  push:
+    branches: [analysis/validity]
+    paths: [tools/validity.py, .github/workflows/validity.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: validity
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Selection check
+        run: |
+          mkdir -p data/logs data/eval
+          for m in jp us; do python tools/validity.py --market $m 2>&1 | tee data/logs/validity_$m.log || true; done
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/eval/validity_* data/logs/validity_* || true
+          git commit -m "data: validity check $(date -u +%F)" || echo "no changes"
+          git push origin HEAD:analysis/validity
