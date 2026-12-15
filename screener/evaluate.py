@@ -1,5 +1,8 @@
 """Follow every live candidate (A and B lists in data/history) forward, whether or not it was bought.
 
+Until 2026-12-15 the history kept only the first 40 A names of each day (lowest ATR first), while most days
+had 50-110; those dates follow a low-volatility subset. From then on "A_more" holds the rest.
+
 Entry is the next session's open after the list date. Outputs data/eval/live_<market>.{json,md}
 and the per-signal table live_events_<market>.csv.
 
@@ -37,8 +40,8 @@ def load_signals(market: str) -> pd.DataFrame:
         reg = d.get("market_regime") or {}
         picks = set(d.get("picks") or [])
         b50 = reg.get("pct_above_sma50")
-        for rank in ("A", "B"):
-            for r in d.get(rank, []):
+        for rank, key in (("A", "A"), ("A", "A_more"), ("B", "B")):
+            for r in d.get(key, []):
                 rows.append({"ticker": r["ticker"], "signal_date": r.get("date") or f.name[:10], "rank": rank,
                              "rs_rating": r.get("rs_rating"), "triggers": r.get("triggers") or [],
                              "flags": [x for x in (r.get("flags") or []) if x != "fin_unknown"],

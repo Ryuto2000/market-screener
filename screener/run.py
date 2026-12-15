@@ -30,6 +30,8 @@ CFG = {
 CRYPTO_WORDS = ("coin", "crypto", "bitcoin", "blockchain", "metaplanet", "メタプラネット", "strategy inc",
                 "marathon digital", "mara holdings", "riot platforms", "galaxy digital", "暗号", "ビットコイン")
 CHUNK = 150
+HISTORY_COMPACT = ("ticker", "date", "sector", "close", "rs_rating", "vol_ratio", "atr_pct", "triggers", "flags", "plus",
+                   "next_earnings", "bdays_to_earnings")
 DETAIL_LIMIT = 250  # earnings/fundamentals lookups (2 requests each)
 # Yahoo's quarterly statements for most Tokyo listings come back empty or fail ("Invalid Crumb"); skip them there.
 FUNDAMENTALS = {"jp": False, "us": True}
@@ -297,6 +299,10 @@ def main(market: str) -> int:
     day = result["data_date"] or started.date().isoformat()
     slim = {k: result[k] for k in ("generated_at", "market", "data_date", "benchmark", "counts", "market_regime",
                                    "picks", "A", "B")}
+    # "A" above keeps the first 40 in full; the live follow-up (screener.evaluate) needs every A name,
+    # so the rest go in compactly (on most days there are 50-110 A names in Japan)
+    slim["A_more"] = [{k: r.get(k) for k in HISTORY_COMPACT}
+                      for r in [r for r in out if r["rank_hint"] == "A"][40:]]
     (DATA / "history" / f"{day}_{market}.json").write_text(
         json.dumps(clean(slim), ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     if _FIN_ERRORS:

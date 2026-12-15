@@ -64,3 +64,18 @@ def test_mark_first_gap():
     assert x == [True, False, True]  # back after 5 lists without A
     y = ev[ev["ticker"] == "Y"].sort_values("signal_date")["first_a"].tolist()
     assert y == [True] + [False] * 6
+
+
+def test_live_reads_a_more(tmp_path, monkeypatch):
+    import json
+    from screener import evaluate
+    day = {"market_regime": {}, "picks": ["1.T"],
+           "A": [{"ticker": "1.T", "date": "2026-12-15"}],
+           "A_more": [{"ticker": "2.T", "date": "2026-12-15"}],
+           "B": [{"ticker": "3.T", "date": "2026-12-15"}]}
+    (tmp_path / "2026-12-15_jp.json").write_text(json.dumps(day))
+    monkeypatch.setattr(evaluate, "HIST", tmp_path)
+    ev = evaluate.load_signals("jp").set_index("ticker")
+    assert ev.loc["2.T", "rank"] == "A" and bool(ev.loc["2.T", "first_a"])
+    assert bool(ev.loc["1.T", "picked"]) and not bool(ev.loc["2.T", "picked"])
+    assert ev.loc["3.T", "rank"] == "B"
