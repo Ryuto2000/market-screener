@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:15:29+00:00",
+ "generated_at": "2026-12-15T06:40:32+00:00",
  "market": "us",
  "data_date": "2026-12-14",
  "benchmark": {
@@ -11,6 +11,20 @@
   "A": 0,
   "B": 0
  },
+ "market_regime": {
+  "benchmark_close": 697.43,
+  "benchmark_sma50": 747.4748,
+  "benchmark_sma200": 735.394,
+  "benchmark_state": "mixed",
+  "pct_above_sma50": 34.7,
+  "pct_above_sma200": 43.3,
+  "pct_trend_template": 17.6,
+  "benchmark_distribution_days_25": 8,
+  "risk_per_trade": 0.003,
+  "caution": "5+ distribution days in 25 sessions"
+ },
+ "picks": [],
  "A": [],
- "B": []
+ "B": [],
+ "A_more": []
 }
