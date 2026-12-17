@@ -1,0 +1,30 @@
+{
+ "generated_at": "2026-12-17T22:15:27+00:00",
+ "market": "us",
+ "data_date": "2026-12-17",
+ "benchmark": {
+  "ticker": "SPY",
+  "name": "S&P 500 (SPY)",
+  "ret_6m": -0.037
+ },
+ "counts": {
+  "A": 0,
+  "B": 0
+ },
+ "market_regime": {
+  "benchmark_close": 719.14,
+  "benchmark_sma50": 742.9292,
+  "benchmark_sma200": 735.6541,
+  "benchmark_state": "mixed",
+  "pct_above_sma50": 32.8,
+  "pct_above_sma200": 43.2,
+  "pct_trend_template": 15.1,
+  "benchmark_distribution_days_25": 9,
+  "risk_per_trade": 0.003,
+  "caution": "5+ distribution days in 25 sessions"
+ },
+ "picks": [],
+ "A": [],
+ "B": [],
+ "A_more": []
+}
