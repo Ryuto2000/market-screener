@@ -1,0 +1,54 @@
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
+downloaded 1/1
+downloaded 150/3696
+downloaded 300/3696
+downloaded 450/3696
+downloaded 600/3696
+downloaded 750/3696
+downloaded 900/3696
+downloaded 1050/3696
+downloaded 1200/3696
+downloaded 1350/3696
+downloaded 1500/3696
+downloaded 1650/3696
+downloaded 1800/3696
+downloaded 1950/3696
+downloaded 2100/3696
+downloaded 2250/3696
+downloaded 2400/3696
+downloaded 2550/3696
+downloaded 2700/3696
+downloaded 2850/3696
+downloaded 3000/3696
+downloaded 3150/3696
+downloaded 3300/3696
+downloaded 3450/3696
+downloaded 3600/3696
+downloaded 3696/3696
+08:57:59 with history: 3644 (dropped 4)
+08:58:07 masks 500/3644
+08:58:11 masks 1000/3644
+08:58:14 masks 1500/3644
+08:58:18 masks 2000/3644
+08:58:22 masks 2500/3644
+08:58:26 masks 3000/3644
+08:58:30 masks 3500/3644
+08:58:31 L: 39298 candidate entries
+08:58:31 T: 16143 candidate entries
+08:58:31 TF: 12744 candidate entries
+08:58:36 L 5000/30000
+08:58:40 L 10000/30000
+08:58:45 L 15000/30000
+08:58:49 L 20000/30000
+08:58:54 L 25000/30000
+08:58:58 L 30000/30000
+08:59:02 T 5000/16143
+08:59:06 T 10000/16143
+08:59:10 T 15000/16143
+08:59:16 TF 5000/12744
+08:59:20 TF 10000/12744
+08:59:50 A 5000/21217
+09:00:17 A 10000/21217
+09:00:44 A 15000/21217
+09:01:12 A 20000/21217
+09:01:19 done
