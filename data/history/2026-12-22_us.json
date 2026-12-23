@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:15:31+00:00",
+ "generated_at": "2026-12-23T06:40:43+00:00",
  "market": "us",
  "data_date": "2026-12-22",
  "benchmark": {
@@ -17,8 +17,8 @@
   "benchmark_sma200": 736.4322,
   "benchmark_state": "mixed",
   "pct_above_sma50": 38.9,
-  "pct_above_sma200": 47.1,
-  "pct_trend_template": 17.4,
+  "pct_above_sma200": 47.3,
+  "pct_trend_template": 17.6,
   "benchmark_distribution_days_25": 7,
   "risk_per_trade": 0.003,
   "caution": "5+ distribution days in 25 sessions"
