@@ -1,6 +1,6 @@
 universe: 3696
 downloaded 1/1
-benchmark last bars: ['2026-12-22', '2026-12-23', '2026-12-24']
+benchmark last bars: ['2026-12-23', '2026-12-24', '2026-12-25']
 downloaded 150/3731
 downloaded 300/3731
 downloaded 450/3731
@@ -34,6 +34,11 @@ downloaded 2250/3731
 downloaded 2400/3731
 downloaded 2550/3731
 downloaded 2700/3731
+$7743.T: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['7743.T']: possibly delisted; no price data found  (period=5d)
+patch failed 7743.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 downloaded 2850/3731
 downloaded 3000/3731
 $8254.T: possibly delisted; no price data found  (period=5d)
@@ -58,11 +63,11 @@ patch failed 7878.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo]
 downloaded 3731/3731
 latest session rebuilt from 60m bars: 7, official close applied: 7
 downloaded 1/1
-last bar dates: {'2026-12-24': 3675, '2026-12-23': 13, '2026-12-10': 3}
-liquid & enough history: 1040
-regime: {'benchmark_close': 413.1000061035156, 'benchmark_sma50': 410.5519989013672, 'benchmark_sma200': 408.81389907836916, 'benchmark_state': 'uptrend', 'pct_above_sma50': 58.9, 'pct_above_sma200': 50.6, 'pct_trend_template': 24.0, 'benchmark_distribution_days_25': 3, 'risk_per_trade': 0.003}
-JPX scheduled earnings dates: 429
-trend + RS pass: 250
+last bar dates: {'2026-12-25': 3679, '2026-12-24': 9, '2026-12-10': 3}
+liquid & enough history: 1038
+regime: {'benchmark_close': 411.20001220703125, 'benchmark_sma50': 410.1219989013672, 'benchmark_sma200': 408.8218991088867, 'benchmark_state': 'uptrend', 'pct_above_sma50': 58.5, 'pct_above_sma200': 50.0, 'pct_trend_template': 24.6, 'benchmark_distribution_days_25': 3, 'risk_per_trade': 0.003}
+JPX scheduled earnings dates: 425
+trend + RS pass: 255
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
@@ -563,6 +568,16 @@ trend + RS pass: 250
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
-fundamentals known: 0/250
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+fundamentals known: 0/255
 price table: 3732 tickers
-done: A=92 B=102 errors=0
+done: A=93 B=108 errors=0
