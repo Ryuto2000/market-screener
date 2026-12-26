@@ -1,4 +1,4 @@
-08:50:38 universe: 3696
+09:19:19 universe: 3696
 downloaded 1/1
 downloaded 150/3696
 downloaded 300/3696
@@ -25,13 +25,13 @@ downloaded 3300/3696
 downloaded 3450/3696
 downloaded 3600/3696
 downloaded 3696/3696
-08:53:09 dropped 4 tickers with broken price history
-08:53:09 with history: 3644
-08:53:37 scanned 500/3644; signals 3755
-08:53:52 scanned 1000/3644; signals 6112
-08:54:12 scanned 1500/3644; signals 9225
-08:54:34 scanned 2000/3644; signals 12731
-08:55:01 scanned 2500/3644; signals 17084
-08:55:29 scanned 3000/3644; signals 21521
-08:56:04 scanned 3500/3644; signals 27327
-08:56:09 signals: 28145
+09:22:36 dropped 5 tickers with broken price history
+09:22:36 with history: 3643
+09:23:16 scanned 500/3643; signals 3765
+09:23:39 scanned 1000/3643; signals 6125
+09:24:07 scanned 1500/3643; signals 9219
+09:24:39 scanned 2000/3643; signals 12723
+09:25:17 scanned 2500/3643; signals 17093
+09:25:56 scanned 3000/3643; signals 21544
+09:26:45 scanned 3500/3643; signals 27337
+09:26:53 signals: 28156

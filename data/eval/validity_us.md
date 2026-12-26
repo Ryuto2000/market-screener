@@ -1,29 +1,29 @@
-# Selection check US (2022-11-02 to 2026-12-17)
+# Selection check US (2022-11-08 to 2026-12-23)
 
 Returns in % of the entry, mean per trade. close = current exit rules with the stop checked on the close; noearn = the same without the earnings exit; r20/r60 = plain holding returns.
 
 | group | n | r20 | r60 | intraday | close | noearn | win% (close) | top10% share |
 |---|---|---|---|---|---|---|---|---|
-| L: liquid, any day | 30000 | 1.21 | 3.74 | 1.37 | 1.76 | 2.11 | 43.2 | 73.0 |
-| T: + trend template and RS > benchmark | 13377 | -0.45 | 1.86 | -0.04 | 0.31 | 0.4 | 36.7 | 79.0 |
-| TF: + market filters, no trigger | 1375 | 0.85 | 5.59 | 1.6 | 2.76 | 3.56 | 35.8 | 79.1 |
+| L: liquid, any day | 30000 | 1.19 | 3.66 | 1.36 | 1.77 | 2.12 | 43.6 | 72.7 |
+| T: + trend template and RS > benchmark | 13427 | -0.43 | 1.98 | -0.13 | 0.11 | 0.39 | 36.6 | 78.3 |
+| TF: + market filters, no trigger | 1371 | 0.93 | 5.85 | 1.57 | 2.57 | 3.51 | 36.5 | 79.8 |
 | A: screener A (trigger + rules) | 194 | 3.46 | 13.81 | 6.08 | 8.58 | 9.48 | 46.4 | 71.0 |
 
 ## close (current rules) by entry year
 
 | group | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
-| L | 1.16 (1270) | 2.78 (6983) | 2.24 (7158) | 2.03 (7269) | 0.14 (7320) |
-| T | -2.45 (401) | 2.2 (2907) | 1.1 (3954) | 0.24 (2822) | -1.89 (3293) |
-| TF | None (0) | 3.5 (333) | 2.47 (701) | 8.06 (168) | -2.62 (173) |
+| L | 0.47 (1166) | 2.75 (6925) | 2.26 (7231) | 1.95 (7300) | 0.38 (7378) |
+| T | -2.43 (381) | 1.71 (2892) | 0.81 (3979) | 0.21 (2845) | -1.92 (3330) |
+| TF | None (0) | 2.58 (328) | 2.56 (702) | 8.51 (168) | -3.16 (173) |
 | A | None (0) | 2.9 (59) | 10.47 (126) | 41.42 (5) | -8.24 (4) |
 
 ## A minus each group, same entry month (removes market timing)
 
 | vs | close: all | months above | 2022 | 2023 | 2024 | 2025 | 2026 | r60: all |
 |---|---|---|---|---|---|---|---|---|
-| L | 5.74 | 7/15 | None | -1.72 | 8.45 | 39.62 | -11.74 | 10.03 |
-| T | 5.69 | 7/15 | None | -4.31 | 9.42 | 40.7 | -8.2 | 10.17 |
-| TF | 4.3 | 9/15 | None | -6.46 | 8.36 | 35.02 | -3.09 | 7.85 |
+| L | 5.89 | 8/15 | None | -1.61 | 8.63 | 39.64 | -12.28 | 9.89 |
+| T | 6.21 | 7/15 | None | -3.18 | 9.69 | 39.93 | -7.15 | 10.14 |
+| TF | 4.82 | 7/15 | None | -5.16 | 8.59 | 34.01 | -3.1 | 7.36 |
 
-Benchmark (SPY) by calendar year: 2021 4.4%, 2022 -19.9%, 2023 24.8%, 2024 24.0%, 2025 16.6%, 2026 6.5%; mean 60-session return from a random day 2.74%.
+Benchmark (SPY) by calendar year: 2021 -0.5%, 2022 -19.9%, 2023 24.8%, 2024 24.0%, 2025 16.6%, 2026 8.4%; mean 60-session return from a random day 2.75%.
