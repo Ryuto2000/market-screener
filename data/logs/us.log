@@ -1,7 +1,7 @@
 warning: no symbol table found at https://en.wikipedia.org/wiki/Nasdaq-100
 universe: 903
 downloaded 1/1
-benchmark last bars: ['2026-12-22', '2026-12-23', '2026-12-24']
+benchmark last bars: ['2026-12-23', '2026-12-24', '2026-12-28']
 downloaded 1/1
 downloaded 150/918
 downloaded 300/918
@@ -10,9 +10,9 @@ downloaded 600/918
 downloaded 750/918
 downloaded 900/918
 downloaded 918/918
-last bar dates: {'2026-12-24': 903}
+last bar dates: {'2026-12-28': 903}
 liquid & enough history: 900
-regime: {'benchmark_close': 740.22998046875, 'benchmark_sma50': 738.6097961425781, 'benchmark_sma200': 737.0379992675781, 'benchmark_state': 'uptrend', 'pct_above_sma50': 47.9, 'pct_above_sma200': 52.1, 'pct_trend_template': 20.2, 'benchmark_distribution_days_25': 6, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
+regime: {'benchmark_close': 738.5800170898438, 'benchmark_sma50': 737.9455969238281, 'benchmark_sma200': 737.4005993652344, 'benchmark_state': 'uptrend', 'pct_above_sma50': 47.9, 'pct_above_sma200': 52.4, 'pct_trend_template': 20.2, 'benchmark_distribution_days_25': 6, 'risk_per_trade': 0.003, 'caution': '5+ distribution days in 25 sessions'}
 trend + RS pass: 182
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
