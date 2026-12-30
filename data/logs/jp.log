@@ -1,6 +1,6 @@
 universe: 3696
 downloaded 1/1
-benchmark last bars: ['2026-12-25', '2026-12-28', '2026-12-29']
+benchmark last bars: ['2026-12-28', '2026-12-29', '2026-12-30']
 downloaded 150/3731
 downloaded 300/3731
 downloaded 450/3731
@@ -66,13 +66,13 @@ $7878.T: possibly delisted; no price data found  (period=5d)
 ['7878.T']: possibly delisted; no price data found  (period=5d)
 patch failed 7878.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 downloaded 3731/3731
-latest session rebuilt from 60m bars: 2, official close applied: 2
+latest session rebuilt from 60m bars: 6, official close applied: 6
 downloaded 1/1
-last bar dates: {'2026-12-29': 3676, '2026-12-28': 12, '2026-12-10': 3}
-liquid & enough history: 1031
-regime: {'benchmark_close': 416.79998779296875, 'benchmark_sma50': 409.3159991455078, 'benchmark_sma200': 409.1928991699219, 'benchmark_state': 'uptrend', 'pct_above_sma50': 66.0, 'pct_above_sma200': 52.2, 'pct_trend_template': 24.7, 'benchmark_distribution_days_25': 2, 'risk_per_trade': 0.003}
-JPX scheduled earnings dates: 401
-trend + RS pass: 255
+last bar dates: {'2026-12-30': 3672, '2026-12-29': 15, '2026-12-10': 3}
+liquid & enough history: 1025
+regime: {'benchmark_close': 419.29998779296875, 'benchmark_sma50': 409.1739990234375, 'benchmark_sma200': 409.34139923095705, 'benchmark_state': 'mixed', 'pct_above_sma50': 67.1, 'pct_above_sma200': 52.1, 'pct_trend_template': 25.9, 'benchmark_distribution_days_25': 2, 'risk_per_trade': 0.003}
+JPX scheduled earnings dates: 400
+trend + RS pass: 265
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
@@ -833,6 +833,26 @@ HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","descri
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
-fundamentals known: 0/255
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+fundamentals known: 0/265
 price table: 3732 tickers
-done: A=95 B=98 errors=0
+done: A=118 B=84 errors=0
