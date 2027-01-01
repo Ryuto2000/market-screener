@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:53:40+00:00",
+ "generated_at": "2027-01-01T06:43:58+00:00",
  "market": "jp",
  "data_date": "2026-12-30",
  "benchmark": {
@@ -8,7 +8,7 @@
   "ret_6m": -0.0155
  },
  "counts": {
-  "A": 118,
+  "A": 117,
   "B": 84
  },
  "market_regime": {
@@ -8276,7 +8276,7 @@
    ],
    "plus": [],
    "next_earnings": "2027-01-13",
-   "bdays_to_earnings": 9
+   "bdays_to_earnings": 8
   },
   {
    "ticker": "7516.T",
@@ -8296,7 +8296,7 @@
    ],
    "plus": [],
    "next_earnings": "2027-01-12",
-   "bdays_to_earnings": 8
+   "bdays_to_earnings": 7
   },
   {
    "ticker": "9602.T",
@@ -8317,7 +8317,7 @@
     "tight_base"
    ],
    "next_earnings": "2027-01-14",
-   "bdays_to_earnings": 10
+   "bdays_to_earnings": 9
   },
   {
    "ticker": "6814.T",
@@ -8335,7 +8335,7 @@
    ],
    "plus": [],
    "next_earnings": "2027-01-08",
-   "bdays_to_earnings": 6
+   "bdays_to_earnings": 5
   },
   {
    "ticker": "4343.T",
@@ -8353,7 +8353,7 @@
    ],
    "plus": [],
    "next_earnings": "2027-01-13",
-   "bdays_to_earnings": 9
+   "bdays_to_earnings": 8
   },
   {
    "ticker": "3087.T",
@@ -8374,27 +8374,7 @@
     "accumulation"
    ],
    "next_earnings": "2027-01-14",
-   "bdays_to_earnings": 10
-  },
-  {
-   "ticker": "2659.T",
-   "date": "2026-12-30",
-   "sector": "小売業",
-   "close": 3395.0,
-   "rs_rating": 58,
-   "vol_ratio": 0.5917,
-   "atr_pct": 0.016,
-   "triggers": [
-    "b_near_high"
-   ],
-   "flags": [
-    "fin_unknown"
-   ],
-   "plus": [
-    "tight_base"
-   ],
-   "next_earnings": "2027-01-07",
-   "bdays_to_earnings": 5
+   "bdays_to_earnings": 9
   },
   {
    "ticker": "3543.T",
@@ -8414,7 +8394,7 @@
     "tight_base"
    ],
    "next_earnings": "2027-01-13",
-   "bdays_to_earnings": 9
+   "bdays_to_earnings": 8
   }
  ]
 }

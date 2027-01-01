@@ -66,7 +66,6 @@ $7878.T: possibly delisted; no price data found  (period=5d)
 ['7878.T']: possibly delisted; no price data found  (period=5d)
 patch failed 7878.T: Invalid comparison between dtype=datetime64[us, Asia/Tokyo] and Timestamp
 downloaded 3731/3731
-latest session rebuilt from 60m bars: 14, official close applied: 14
 downloaded 1/1
 last bar dates: {'2026-12-30': 3686, '2026-12-10': 3, '2026-12-15': 1}
 liquid & enough history: 1025
@@ -855,4 +854,4 @@ HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","descri
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 fundamentals known: 0/265
 price table: 3732 tickers
-done: A=118 B=84 errors=0
+done: A=117 B=84 errors=0
