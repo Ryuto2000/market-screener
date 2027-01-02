@@ -1,4 +1,5 @@
 warning: no symbol table found at https://en.wikipedia.org/wiki/Nasdaq-100
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
 downloaded 1/1
 downloaded 150/903
 downloaded 300/903
@@ -7,17 +8,17 @@ downloaded 600/903
 downloaded 750/903
 downloaded 900/903
 downloaded 903/903
-09:40:27 with history: 900 (dropped 0)
-09:40:32 masks 500/900
-09:40:35 L: 34744 candidate entries
-09:40:35 T: 13427 candidate entries
-09:40:35 TF: 1371 candidate entries
-09:40:41 L 5000/30000
-09:40:47 L 10000/30000
-09:40:54 L 15000/30000
-09:41:00 L 20000/30000
-09:41:06 L 25000/30000
-09:41:12 L 30000/30000
-09:41:18 T 5000/13427
-09:41:24 T 10000/13427
-09:41:48 done
+10:06:33 with history: 900 (dropped 0)
+10:06:36 masks 500/900
+10:06:39 L: 34774 candidate entries
+10:06:39 T: 13426 candidate entries
+10:06:39 TF: 1369 candidate entries
+10:06:43 L 5000/30000
+10:06:47 L 10000/30000
+10:06:52 L 15000/30000
+10:06:56 L 20000/30000
+10:07:00 L 25000/30000
+10:07:05 L 30000/30000
+10:07:09 T 5000/13426
+10:07:13 T 10000/13426
+10:07:30 done

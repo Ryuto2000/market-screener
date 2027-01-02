@@ -17,41 +17,41 @@ First within 60 sessions: -8% stop 22, +16% 3, neither 15. Median MFE 8.5%, medi
 
 | exit rules | n | win rate | avg win | avg loss | expectancy | profit factor | days (win/loss) | top 10% share of profit |
 |---|---|---|---|---|---|---|---|---|
-| intraday stop | 40 | 40% | 5.5% | -6.0% | -1.40% | 0.61 | 12.0/12.5 | 51% |
-| close stop | 40 | 40% | 5.4% | -7.5% | -2.36% | 0.48 | 12.0/14.0 | 51% |
+| intraday stop | 40 | 40% | 4.9% | -6.0% | -1.65% | 0.55 | 12.0/12.5 | 51% |
+| close stop | 40 | 40% | 4.8% | -7.5% | -2.60% | 0.43 | 12.0/14.0 | 52% |
 
-Add-on: intraday: added in 28%, add lot mean -2.99% of the initial position; close: added in 28%, add lot mean -3.61% of the initial position.
+Add-on: intraday: added in 28%, add lot mean -3.15% of the initial position; close: added in 28%, add lot mean -3.77% of the initial position.
 
 ## by_year
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| 2026 | 40 | 40% | -1.40% | 1.0% |
+| 2026 | 40 | 40% | -1.65% | 1.0% |
 
 ## by_regime
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| unknown | 40 | 40% | -1.40% | 1.0% |
+| unknown | 40 | 40% | -1.65% | 1.0% |
 
 ## by_distribution_days
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| <5 | 40 | 40% | -1.40% | 1.0% |
+| <5 | 40 | 40% | -1.65% | 1.0% |
 
 ## by_rs_rating
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| unknown | 40 | 40% | -1.40% | 1.0% |
+| unknown | 40 | 40% | -1.65% | 1.0% |
 
 ## by_stock_gap_at_entry
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| -2..0% | 30 | 37% | -1.68% | 1.7% |
-| 0..+2% | 10 (small) | 50% | -0.58% | -1.0% |
+| -2..0% | 30 | 37% | -1.88% | 1.7% |
+| 0..+2% | 10 (small) | 50% | -0.95% | -1.0% |
 
 
 # Live A, first appearance only (not on A in the previous 4 lists)
@@ -70,42 +70,42 @@ First within 60 sessions: -8% stop 22, +16% 3, neither 15. Median MFE 8.5%, medi
 
 | exit rules | n | win rate | avg win | avg loss | expectancy | profit factor | days (win/loss) | top 10% share of profit |
 |---|---|---|---|---|---|---|---|---|
-| intraday stop | 40 | 40% | 5.5% | -6.0% | -1.40% | 0.61 | 12.0/12.5 | 51% |
-| close stop | 40 | 40% | 5.4% | -7.5% | -2.36% | 0.48 | 12.0/14.0 | 51% |
+| intraday stop | 40 | 40% | 4.9% | -6.0% | -1.65% | 0.55 | 12.0/12.5 | 51% |
+| close stop | 40 | 40% | 4.8% | -7.5% | -2.60% | 0.43 | 12.0/14.0 | 52% |
 
-Add-on: intraday: added in 28%, add lot mean -2.99% of the initial position; close: added in 28%, add lot mean -3.61% of the initial position.
+Add-on: intraday: added in 28%, add lot mean -3.15% of the initial position; close: added in 28%, add lot mean -3.77% of the initial position.
 
 ## by_year
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| 2026 | 40 | 40% | -1.40% | 1.0% |
+| 2026 | 40 | 40% | -1.65% | 1.0% |
 
 ## by_regime
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| unknown | 40 | 40% | -1.40% | 1.0% |
+| unknown | 40 | 40% | -1.65% | 1.0% |
 
 ## by_distribution_days
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| <5 | 40 | 40% | -1.40% | 1.0% |
+| <5 | 40 | 40% | -1.65% | 1.0% |
 
 ## by_rs_rating
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| unknown | 40 | 40% | -1.40% | 1.0% |
+| unknown | 40 | 40% | -1.65% | 1.0% |
 
 ## by_stock_gap_at_entry
 
 | group | n | win rate | expectancy | 20d mean |
 |---|---|---|---|---|
-| -2..0% | 30 | 37% | -1.68% | 1.7% |
-| 0..+2% | 10 (small) | 50% | -0.58% | -1.0% |
+| -2..0% | 30 | 37% | -1.88% | 1.7% |
+| 0..+2% | 10 (small) | 50% | -0.95% | -1.0% |
 
 ## B-candidates (no trigger yet)
 
-n=40, 20d mean 0.0066, rules expectancy 0.003
+n=40, 20d mean 0.0066, rules expectancy 0.0006
